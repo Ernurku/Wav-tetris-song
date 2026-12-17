@@ -1,0 +1,1491 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Platonus</title>
+  <link rel="icon" type="image/png"
+    href="data:image/png;base64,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">
+  <style>
+    :root {
+      --side: #343434;
+      --red: #d60435;
+      --bg: #f5f5f9;
+      --card: #fff;
+      --line: #e6e8eb;
+      --txt: #3a3d42;
+      --muted: #7a8088;
+      --blue: #0077c8;
+      --green: #118a72;
+      --gray: #e5e7eb;
+      --ring: #d60435;
+      --ok: #16a34a;
+      --bad: #dc2626;
+      --hd: #697a8d;
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    html,
+    body {
+      margin: 0;
+      height: 100%
+    }
+
+    body {
+      font-family: "Public Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--txt);
+      font-size: 14px
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer
+    }
+
+    /* ---------- левая панель (80px, #343434) ---------- */
+    .sb {
+      position: fixed;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 80px;
+      background: var(--side);
+      z-index: 5
+    }
+
+    .logo {
+      position: absolute;
+      left: 50%;
+      top: 20px;
+      width: 49px;
+      transform: translateX(-50%)
+    }
+
+    .logo svg {
+      display: block;
+      width: 100%;
+      height: auto
+    }
+
+    .sb nav {
+      position: absolute;
+      top: 115px;
+      left: 0;
+      width: 80px
+    }
+
+    .sb a {
+      display: flex;
+      height: 41px;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer
+    }
+
+    .sb a svg {
+      fill: #fff;
+      display: block
+    }
+
+    .sb a:hover svg {
+      opacity: .8
+    }
+
+    /* ---------- основная область ---------- */
+    .main {
+      margin-left: 80px;
+      min-height: 100%;
+      display: flex;
+      flex-direction: column;
+      padding-bottom: 37px
+    }
+
+    .hdr {
+      height: 62px;
+      background: #fff;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      padding: 0 0 0 20px
+    }
+
+    .hdr-r {
+      display: block;
+      margin-left: 7px
+    }
+
+    .srch {
+      margin-right: auto;
+      position: relative;
+      flex: 1;
+      min-width: 120px;
+      padding-right: 16px
+    }
+
+    .srch input {
+      width: 100%;
+      height: 42px;
+      border: 0;
+      border-radius: 0;
+      padding: 0 10px;
+      font: inherit;
+      font-size: 14px;
+      color: #566a7f;
+      background: #fff;
+      outline: none;
+      box-shadow: none
+    }
+
+    .srch input:focus {
+      border: 0;
+      outline: none;
+      box-shadow: none
+    }
+
+    .sres {
+      position: absolute;
+      top: 46px;
+      left: 0;
+      width: 280px;
+      max-width: calc(100vw - 120px);
+      max-height: 25vh;
+      overflow: auto;
+      background: #fff;
+      border-radius: 6px;
+      box-shadow: 0 4px 14px rgba(67, 89, 113, .18);
+      z-index: 20;
+      padding: 2px 0
+    }
+
+    .sr {
+      padding: 5px 10px;
+      cursor: pointer;
+      font-size: 11px;
+      color: #697a8d;
+      border-bottom: 1px solid #f0f1f3
+    }
+
+    .sr span {
+      display: block;
+      color: #3a3d42;
+      font-size: 12px;
+      margin-top: 1px
+    }
+
+    .sr.on,
+    .sr:hover {
+      background: #eef4fb
+    }
+
+    .sr.none,
+    .sr.cnt {
+      cursor: default;
+      background: #fff
+    }
+
+    .mod {
+      position: fixed;
+      inset: 0;
+      background: rgba(34, 48, 62, .45);
+      z-index: 30;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 80px 16px;
+      overflow: auto
+    }
+
+    .mbox {
+      background: #fff;
+      border-radius: 8px;
+      max-width: 820px;
+      width: 100%;
+      padding: 20px 24px 8px;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, .25)
+    }
+
+    .mbox .h {
+      font-size: 12.5px;
+      color: #7a8088;
+      margin-bottom: 6px
+    }
+
+    .mbox .opt {
+      cursor: default
+    }
+
+    .mbox .tag {
+      margin-left: auto;
+      font-size: 11px;
+      color: #13753a;
+      white-space: nowrap
+    }
+
+    .sb img {
+      display: block;
+      user-select: none
+    }
+
+    .sbi {
+      position: absolute;
+      top: 100px;
+      left: 0
+    }
+
+    .wrap {
+      padding: 22px 26px 0;
+      flex: 1
+    }
+
+    .panel {
+      background: var(--card);
+      border-radius: 8px;
+      box-shadow: 0 2px 6px 0 rgba(67, 89, 113, .12)
+    }
+
+    .top {
+      padding: 24px 28px 24px
+    }
+
+    .hintbtn {
+      background: var(--red);
+      color: #fff;
+      border: 0;
+      border-radius: 6px;
+      height: 39px;
+      padding: 0 22px;
+      font-size: 15px;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      box-shadow: 0 .125rem .25rem 0 rgba(214, 4, 53, .4);
+      transition: all .2s
+    }
+
+    .hintbtn:hover {
+      background: #c00430;
+      box-shadow: 0 .25rem .5rem 0 rgba(214, 4, 53, .45);
+      transform: translateY(-1px)
+    }
+
+    .hintbtn.on .hint-last {
+      color: #ffd2d8
+    }
+
+    .langs {
+      font-size: 16px;
+      color: var(--hd);
+      margin-left: 13px;
+      white-space: nowrap
+    }
+
+    .langs b {
+      color: var(--red);
+      font-weight: 400
+    }
+
+    .ib {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center
+    }
+
+    .ib svg {
+      stroke: var(--hd);
+      fill: none;
+      stroke-width: 1.7;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      display: block
+    }
+
+    .ib.head {
+      margin-left: 14px
+    }
+
+    .ib.mail {
+      margin-left: 25px
+    }
+
+    .ib.bell {
+      margin-left: 22px
+    }
+
+    .badge {
+      position: absolute;
+      top: -10px;
+      right: -10px;
+      background: #ed3c3c;
+      color: #fff;
+      font-size: 11px;
+      font-weight: 600;
+      min-width: 19px;
+      height: 19px;
+      border-radius: 10px;
+      border: 2px solid #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 4px;
+      line-height: 1
+    }
+
+    .ava-s {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #c1c5d8;
+      position: relative;
+      margin-left: 21px;
+      flex: none
+    }
+
+    .ava-s svg {
+      border-radius: 50%;
+      display: block
+    }
+
+    .ava-s i {
+      position: absolute;
+      right: -1px;
+      bottom: 0;
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background: #129c83;
+      border: 2px solid #fff
+    }
+
+    .info {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      margin-top: 4px
+    }
+
+    .who .fio {
+      font-size: 17px;
+      color: #5b6168;
+      margin: 0 0 14px 2px;
+      outline: none;
+      border-bottom: 1px dashed transparent;
+      display: inline-block
+    }
+
+    .who .fio:hover {
+      border-bottom-color: #c5cad1
+    }
+
+    .who .row {
+      display: flex;
+      align-items: center;
+      gap: 26px
+    }
+
+    .ava {
+      width: 92px;
+      height: 92px;
+      border-radius: 50%;
+      background: #c0c5d8;
+      flex: none;
+      overflow: hidden
+    }
+
+    .meta div {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 15px;
+      color: var(--muted);
+      line-height: 25px
+    }
+
+    .meta b {
+      color: #1f4e79;
+      font-weight: 600
+    }
+
+    .meta svg {
+      width: 14px;
+      height: 14px;
+      fill: #5e6a78;
+      flex: none
+    }
+
+    .tm {
+      text-align: center;
+      min-width: 280px;
+      padding-right: 6px
+    }
+
+    .tm .l {
+      font-size: 18.5px;
+      color: #4a4f55
+    }
+
+    .tm .t {
+      font-size: 31px;
+      color: #2d3136;
+      margin: 4px 0 2px;
+      letter-spacing: .5px;
+      font-variant-numeric: tabular-nums
+    }
+
+    .tm .t.warn {
+      color: var(--red)
+    }
+
+    .tm .a {
+      font-size: 15px;
+      color: #5d636a
+    }
+
+    .blue {
+      background: var(--blue);
+      color: #fff;
+      border: 0;
+      border-radius: 3px;
+      padding: 10px 20px;
+      font-size: 15px;
+      margin-top: 12px;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, .2)
+    }
+
+    .blue:hover {
+      background: #006bb4
+    }
+
+    /* ---------- карточка вопроса ---------- */
+    .qwrap {
+      margin-top: 18px;
+      padding: 26px 30px 26px
+    }
+
+    .qhead {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px
+    }
+
+    .arr {
+      border: 0;
+      background: none;
+      font-size: 24px;
+      color: #4a4f55;
+      width: 30px;
+      height: 34px;
+      line-height: 1;
+      padding: 0
+    }
+
+    .arr:hover {
+      color: #000
+    }
+
+    .arr:disabled {
+      opacity: .3;
+      cursor: default
+    }
+
+    .qsel {
+      appearance: none;
+      -webkit-appearance: none;
+      font: inherit;
+      font-size: 15.5px;
+      color: #3a3d42;
+      border: 1px solid #cfd4da;
+      border-radius: 5px;
+      padding: 8px 34px 8px 14px;
+      background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%23555' fill='none' stroke-width='1.3'/%3E%3C/svg%3E") no-repeat right 10px center;
+      cursor: pointer
+    }
+
+    .qlabel {
+      font-size: 15.5px;
+      color: #3a3d42;
+      border: 1px solid #cfd4da;
+      border-radius: 5px;
+      padding: 8px 14px
+    }
+
+    .star {
+      margin-left: auto;
+      border: 0;
+      background: none;
+      font-size: 22px;
+      color: #c9ced5;
+      padding: 0 2px;
+      line-height: 1
+    }
+
+    .star.on {
+      color: #f4a51c
+    }
+
+    .qtext {
+      font-weight: 700;
+      font-size: 19px;
+      color: #6c6c6c;
+      margin: 0 0 10px;
+      line-height: 1.4
+    }
+
+    .opts {
+      margin: 0 0 14px
+    }
+
+    .opt {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      padding: 13px 12px 12px 14px;
+      border-bottom: 1px solid var(--line);
+      cursor: pointer;
+      user-select: none;
+      border-left: 3px solid transparent;
+      transition: background .1s
+    }
+
+    .opt:nth-child(odd) {
+      background: #f5f6f8
+    }
+
+    .opt:hover {
+      background: #eef0f4
+    }
+
+    .rd {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: 1.5px solid #d5d9df;
+      background: #fff;
+      flex: none
+    }
+
+    .opt.sel .rd {
+      border: 7.5px solid var(--ring);
+      box-shadow: 0 0 0 1px rgba(214, 4, 53, .22), 0 0 4px rgba(214, 4, 53, .2)
+    }
+
+    .ot {
+      font-size: 17.5px;
+      color: #3a3d42;
+      line-height: 1.35
+    }
+
+    .mf {
+      display: inline-block;
+      vertical-align: middle;
+      font-family: "Times New Roman", "Liberation Serif", Georgia, serif;
+      overflow: visible;
+      max-width: 100%;
+      height: auto
+    }
+
+    .mimg {
+      display: inline-block;
+      vertical-align: middle;
+      max-width: 100%;
+      height: auto
+    }
+
+    .mimg.diag {
+      display: block;
+      margin: 8px 0
+    }
+
+    .om {
+      font-family: "Times New Roman", "Liberation Serif", Georgia, serif;
+      font-size: 1.05em
+    }
+
+    .om .ov {
+      text-decoration: overline
+    }
+
+    .om .fr {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      vertical-align: middle;
+      line-height: 1.05;
+      margin: 0 2px;
+      font-size: .88em
+    }
+
+    .om .fn {
+      border-bottom: 1px solid currentColor;
+      padding: 0 2px 1px
+    }
+
+    .om .fd {
+      padding: 1px 2px 0
+    }
+
+    .opt.ok {
+      background: #eefaf2;
+      border-left-color: var(--ok)
+    }
+
+    .opt.ok .ot {
+      color: #13753a
+    }
+
+    .opt.bad {
+      background: #fdf0f0;
+      border-left-color: var(--bad)
+    }
+
+    .opt.bad .ot {
+      color: #b91c1c
+    }
+
+    .many .qcard {
+      padding: 4px 0 18px;
+      border-bottom: 2px solid #eef0f2;
+      margin-bottom: 18px;
+      scroll-margin-top: 12px
+    }
+
+    /* ---------- навигация ---------- */
+    .nav {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 18px;
+      margin-top: 10px
+    }
+
+    .sq {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px
+    }
+
+    .n {
+      position: relative;
+      width: 35px;
+      height: 35px;
+      border: 0;
+      border-radius: 4px;
+      background: var(--gray);
+      color: #55595f;
+      font-size: 14.5px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+      box-shadow: inset 0 -2px 0 rgba(0, 0, 0, .08)
+    }
+
+    .n.ans {
+      background: var(--green);
+      color: #fff
+    }
+
+    .n.cur {
+      background: var(--blue);
+      color: #fff
+    }
+
+    .n.st:after {
+      content: "";
+      position: absolute;
+      top: -3px;
+      right: -3px;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #f4b400;
+      border: 1.5px solid #fff
+    }
+
+    .n.r-ok {
+      background: var(--green);
+      color: #fff
+    }
+
+    .n.r-bad {
+      background: #d9534f;
+      color: #fff
+    }
+
+    .n.r-none {
+      background: #b8bec6;
+      color: #fff
+    }
+
+    .fin {
+      border: 1px solid #b9bfc6;
+      background: #fff;
+      color: #6b7178;
+      border-radius: 4px;
+      padding: 10px 22px;
+      font-size: 15px;
+      white-space: nowrap
+    }
+
+    .fin.go {
+      background: var(--green);
+      border-color: var(--green);
+      color: #fff;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, .2)
+    }
+
+    .fin.go:hover {
+      background: #0e7a65
+    }
+
+    footer {
+      position: fixed;
+      left: 80px;
+      right: 0;
+      bottom: 0;
+      height: 37px;
+      background: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      color: #727c98;
+      z-index: 4
+    }
+
+    footer i {
+      font-style: normal;
+      color: var(--red)
+    }
+
+    .blk-nav {
+      position: absolute;
+      right: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      opacity: .25
+    }
+
+    .blk-nav button {
+      font-size: 12px;
+      border: 1px solid #d4d8de;
+      background: #fff;
+      color: #697a8d;
+      border-radius: 3px;
+      padding: 3px 9px;
+      line-height: 1.2
+    }
+
+    .blk-nav button:hover {
+      background: #f3f4f6;
+      color: #3a3d42
+    }
+
+    /* ---------- результаты ---------- */
+    .res h2 {
+      font-size: 19px;
+      color: #3b3f44;
+      margin: 0 0 14px;
+      font-weight: 700
+    }
+
+    .score {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      margin-bottom: 12px
+    }
+
+    .score b {
+      font-size: 42px;
+      color: var(--green);
+      font-weight: 600
+    }
+
+    .score span {
+      font-size: 18px;
+      color: #5a6067
+    }
+
+    .score.low b {
+      color: #d9534f
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 18px
+    }
+
+    .grid div {
+      background: #f6f7f9;
+      border: 1px solid #eceef1;
+      border-radius: 4px;
+      padding: 9px 12px;
+      font-size: 12px;
+      color: var(--muted)
+    }
+
+    .grid div b {
+      display: block;
+      font-size: 15px;
+      color: #33373c;
+      margin-top: 2px
+    }
+
+    .acts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px
+    }
+
+    .acts button {
+      border-radius: 3px;
+      padding: 9px 16px;
+      font-size: 13.5px;
+      border: 1px solid #c3c8ce;
+      background: #fff;
+      color: #3e4349
+    }
+
+    .acts button:hover {
+      background: #f3f4f6
+    }
+
+    .acts .pri {
+      background: var(--green);
+      border-color: var(--green);
+      color: #fff;
+      font-weight: 600
+    }
+
+    .acts .pri:hover {
+      background: #0e7a65
+    }
+
+    .acts button:disabled {
+      opacity: .45;
+      cursor: default
+    }
+
+    .tog {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: #4c5157;
+      margin: 4px 0 14px;
+      cursor: pointer;
+      user-select: none
+    }
+
+    .rv {
+      border: 1px solid #eceef1;
+      border-radius: 4px;
+      padding: 12px 14px 6px;
+      margin-bottom: 10px
+    }
+
+    .rv .h {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 4px
+    }
+
+    .rv .qtext {
+      font-size: 15px
+    }
+
+    .rv .opt {
+      cursor: default;
+      padding: 7px 10px
+    }
+
+    .rv .opt:hover {
+      background: transparent
+    }
+
+    .rv .opt:nth-child(odd):hover {
+      background: #f5f6f8
+    }
+
+    .rv .opt.ok:hover {
+      background: #eefaf2
+    }
+
+    .rv .opt.bad:hover {
+      background: #fdf0f0
+    }
+
+    .rv .tag {
+      margin-left: auto;
+      font-size: 11px;
+      white-space: nowrap;
+      color: var(--muted)
+    }
+
+    .empty {
+      color: var(--green);
+      font-size: 15px;
+      padding: 8px 0 14px
+    }
+
+    @media (max-width:860px) {
+      .sb {
+        display: none
+      }
+
+      .main {
+        margin-left: 0
+      }
+
+      footer {
+        left: 0;
+        justify-content: space-between;
+        padding: 0 10px;
+        gap: 8px
+      }
+
+      footer span {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap
+      }
+
+      .blk-nav {
+        position: static;
+        transform: none;
+        flex-shrink: 0
+      }
+
+      .hdr {
+        height: 56px;
+        padding: 0 12px;
+        gap: 0
+      }
+
+      .srch {
+        width: auto;
+        flex: 1;
+        margin-right: 8px;
+        padding-right: 0
+      }
+
+      .sres {
+        width: min(280px, calc(100vw - 24px));
+        max-width: none
+      }
+
+      .hdr-r {
+        display: none
+      }
+
+      .langs,
+      .ib.head,
+      .ib.mail {
+        display: none
+      }
+
+      .hintbtn {
+        height: 36px;
+        padding: 0 14px;
+        font-size: 14px
+      }
+
+      .wrap {
+        padding: 8px 8px 0
+      }
+
+      .top {
+        padding: 12px 12px 14px
+      }
+
+      .info {
+        flex-direction: column;
+        align-items: stretch
+      }
+
+      .who .row {
+        gap: 12px
+      }
+
+      .ava {
+        width: 56px;
+        height: 56px
+      }
+
+      .tm {
+        min-width: 0;
+        border-top: 1px solid var(--line);
+        padding-top: 10px
+      }
+
+      .qwrap {
+        padding: 14px 12px
+      }
+
+      .nav {
+        flex-direction: column
+      }
+
+      .fin {
+        align-self: flex-end
+      }
+
+      .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <aside class="sb">
+    <div class="logo"><svg width="49" height="71" viewBox="0 0 1039 1500" fill="none"
+        xmlns="http://www.w3.org/2000/svg">
+        <rect width="1034.45" height="1270.63" fill="#D60435" />
+        <path
+          d="M10.9473 1497.53V1374H63.9314C79.7089 1374 92.1896 1377.88 101.373 1385.64C110.675 1393.29 115.326 1404 115.326 1417.76C115.326 1431.88 110.44 1442.82 100.667 1450.59C90.8944 1458.35 78.0605 1462.23 62.1652 1462.23H45.2103V1497.53H10.9473ZM45.2103 1435.41H61.4588C67.5814 1435.41 72.35 1433.94 75.7645 1431C79.2968 1428.06 81.0629 1424.06 81.0629 1419C81.0629 1413.7 79.2968 1409.7 75.7645 1407C72.35 1404.17 67.5225 1402.76 61.2822 1402.76H45.2103V1435.41Z"
+          fill="white" />
+        <path d="M134.197 1497.53V1374H168.46V1467.53H228.333V1497.53H134.197Z" fill="white" />
+        <path
+          d="M237.554 1497.53L290.185 1373.11H323.211L375.842 1497.53H339.107L330.099 1475.47H282.414L273.583 1497.53H237.554ZM292.481 1448.82H320.209L306.433 1413.7L292.481 1448.82Z"
+          fill="white" />
+        <path d="M422.454 1497.53V1404H385.366V1374H493.806V1404H456.718V1497.53H422.454Z" fill="white" />
+        <path
+          d="M617.592 1481.29C604.876 1493.76 589.039 1500 570.083 1500C551.126 1500 535.29 1493.82 522.574 1481.47C509.975 1469 503.676 1453.76 503.676 1435.76C503.676 1417.88 510.034 1402.7 522.75 1390.23C535.584 1377.76 551.48 1371.52 570.436 1371.52C589.393 1371.52 605.17 1377.76 617.769 1390.23C630.485 1402.58 636.843 1417.76 636.843 1435.76C636.843 1453.65 630.426 1468.82 617.592 1481.29ZM570.436 1469.12C579.738 1469.12 587.273 1465.88 593.043 1459.41C598.93 1452.94 601.873 1445.06 601.873 1435.76C601.873 1426.59 598.871 1418.76 592.866 1412.29C586.861 1405.7 579.267 1402.41 570.083 1402.41C560.899 1402.41 553.363 1405.64 547.476 1412.11C541.707 1418.58 538.822 1426.47 538.822 1435.76C538.822 1444.94 541.766 1452.82 547.653 1459.41C553.658 1465.88 561.252 1469.12 570.436 1469.12Z"
+          fill="white" />
+        <path
+          d="M659.106 1497.53V1374H691.073L741.938 1439.29V1374H775.848V1497.53H745.823L693.016 1429.76V1497.53H659.106Z"
+          fill="white" />
+        <path
+          d="M857.824 1499.82C839.692 1499.82 825.621 1495.12 815.613 1485.71C805.605 1476.29 800.601 1462.17 800.601 1443.35V1374H835.394V1442.64C835.394 1451.35 837.396 1457.94 841.399 1462.41C845.52 1466.76 851.113 1468.94 858.177 1468.94C865.242 1468.94 870.776 1466.82 874.779 1462.59C878.9 1458.35 880.96 1452 880.96 1443.53V1374H915.753V1442.47C915.753 1461.76 910.631 1476.18 900.388 1485.71C890.262 1495.12 876.074 1499.82 857.824 1499.82Z"
+          fill="white" />
+        <path
+          d="M989.015 1499.65C965.702 1499.65 946.392 1492.82 931.085 1479.18L950.16 1456.41C962.523 1466.29 975.886 1471.23 990.251 1471.23C999.67 1471.23 1004.38 1468.29 1004.38 1462.41C1004.38 1459.82 1002.97 1457.7 1000.14 1456.06C997.316 1454.29 991.782 1452.47 983.54 1450.59C976.004 1448.82 969.764 1447.12 964.819 1445.47C959.991 1443.7 955.223 1441.41 950.513 1438.59C945.921 1435.64 942.506 1431.94 940.269 1427.47C938.032 1423 936.914 1417.64 936.914 1411.41C936.914 1399.76 941.211 1390.29 949.806 1383C958.519 1375.58 970.176 1371.88 984.776 1371.88C1005.03 1371.88 1021.98 1377.35 1035.64 1388.29L1018.51 1412.47C1006.97 1404.35 995.432 1400.29 983.893 1400.29C979.89 1400.29 976.828 1401.05 974.709 1402.58C972.59 1404.11 971.53 1406.11 971.53 1408.58C971.53 1411.41 972.943 1413.64 975.769 1415.29C978.712 1416.94 984.423 1418.7 992.9 1420.59C1008.44 1424 1019.98 1428.59 1027.52 1434.35C1035.17 1440 1039 1448.35 1039 1459.41C1039 1471.88 1034.46 1481.7 1025.4 1488.88C1016.33 1496.06 1004.2 1499.65 989.015 1499.65Z"
+          fill="white" />
+        <path fill-rule="evenodd" clip-rule="evenodd"
+          d="M461.775 231.892L444.832 292.35L758.095 380.005L775.038 319.546L461.775 231.892ZM358.399 325.952L295.48 311.887L240.941 506.237L397.865 653.428L330.699 690.704L330.671 690.677L295.838 830.897L609.156 917.312L644.664 798.474L313.544 487.891L358.399 325.952ZM382.199 739.029L447.256 699.754L572.062 816.819L563.879 840.265L369.379 785.768L382.174 739.005L382.199 739.029ZM679.425 938.279L740.617 954.182L795.156 759.832L636.421 610.942L705.422 575.387L705.427 575.391L705.429 575.383L705.45 575.372L705.435 575.358L740.259 435.172L426.942 348.757L391.433 467.595L722.553 778.178L679.425 938.279ZM653.924 527.061L666.719 480.301L472.219 425.804L464.036 449.249L585.363 563.052L653.924 527.061ZM260.504 949.909L276.832 891.643L657.987 998.295L641.658 1056.56L260.504 949.909Z"
+          fill="white" />
+      </svg></div><img class="sbi"
+      src="data:image/png;base64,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"
+      width="80" height="310" alt="" draggable="false">
+  </aside>
+
+  <div class="main">
+    <header class="hdr">
+      <div class="srch"><input id="sq" type="text" autocomplete="off" spellcheck="false" aria-label="Поиск по вопросам">
+        <div id="sres" class="sres" hidden></div>
+      </div>
+      <button class="hintbtn" id="hintBtn" title="Карта сайта"><svg width="16" height="16" viewBox="0 0 16 16"
+          fill="#fff">
+          <rect x="5.75" y="0.75" width="4.5" height="4" rx=".7" fill="none" stroke="#fff" stroke-width="1.5" />
+          <rect x="7.3" y="5.2" width="1.4" height="3.2" />
+          <rect x="2.1" y="7.7" width="11.8" height="1.4" />
+          <rect x="2.1" y="7.7" width="1.4" height="3.5" />
+          <rect x="7.3" y="7.7" width="1.4" height="3.5" />
+          <rect x="12.5" y="7.7" width="1.4" height="3.5" />
+          <rect x="1" y="11.2" width="3.6" height="3.8" rx=".6" />
+          <rect x="6.2" y="11.2" width="3.6" height="3.8" rx=".6" />
+          <rect x="11.4" y="11.2" width="3.6" height="3.8" rx=".6" />
+        </svg><span id="hintTxt">Карта сайт<span class="hint-last">а</span></span></button>
+      <img class="hdr-r"
+        src="data:image/png;base64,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"
+        width="309" height="62" alt="" draggable="false">
+    </header>
+    <div class="wrap">
+      <section class="panel top">
+        <div class="info">
+          <div class="who">
+            <div class="fio" id="fio" contenteditable="true" spellcheck="false" title="Нажмите, чтобы изменить ФИО">
+              Студент</div>
+            <div class="row">
+              <div class="ava"><svg viewBox="0 0 100 100" width="92" height="92"
+                  style="width:100%;height:100%;display:block">
+                  <circle cx="50" cy="36.8" r="18" fill="#000" />
+                  <path d="M19.48 81.41A31 24.5 0 0 1 80.52 81.41A43.8 43.8 0 0 1 19.48 81.41Z" fill="#000" />
+                </svg></div>
+              <div class="meta">
+                <div><svg viewBox="0 0 12 12">
+                    <rect x="1.5" y="1" width="9" height="10" rx="1" />
+                    <rect x="3" y="3" width="6" height="1.3" fill="#fff" />
+                  </svg>Дисциплина: <b>Педагогика</b></div>
+                <div id="durRow"><svg viewBox="0 0 12 12">
+                    <circle cx="6" cy="6" r="5" />
+                    <path d="M6 3v3.3l2 1.3" stroke="#fff" stroke-width="1.2" fill="none" />
+                  </svg>Время тестирования: <b id="durVal">40 мин.</b></div>
+                <div><svg viewBox="0 0 12 12">
+                    <rect x="1" y="2" width="2" height="1.6" />
+                    <rect x="4" y="2" width="7" height="1.6" />
+                    <rect x="1" y="5.2" width="2" height="1.6" />
+                    <rect x="4" y="5.2" width="7" height="1.6" />
+                    <rect x="1" y="8.4" width="2" height="1.6" />
+                    <rect x="4" y="8.4" width="7" height="1.6" />
+                  </svg><span>Вид контроля: <b>Экзамен</b></span></div>
+              </div>
+            </div>
+          </div>
+          <div class="tm">
+            <div class="l">До завершения осталось</div>
+            <div class="t" id="timer">00:40:00</div>
+            <div class="a" id="answered">Вы ответили на 1 из 25</div>
+            <button class="blue" id="allBtn">Показать все вопросы</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel qwrap" id="qwrap"></section>
+    </div>
+  </div>
+  <footer><span>©Platonus v6.26.12 (build# 10 ), 2006-2026 <span
+        style="color:red;">Platonus</span>
+    </span>
+    <div class="blk-nav"><button id="prevBlk" title="Предыдущие 25 вопросов">← Пред. 25</button><button id="nextBlk"
+        title="Следующие 25 вопросов">След. 25 →</button></div>
+  </footer>
+
+  <script>
+    "use strict";
+    const DB = [{"n":1,"q":"Білім беру философиясы мәртебесін анықтаудайы көзқарастар","qt":"Білім беру философиясы мәртебесін анықтаудайы көзқарастар","a":["Білім беру философиясы ғылыми білімдердің пәнаралық саласы.","Философия саласы","Қолданбалы философия","Педагогика саласы","Әдіснамалық оқулар"],"at":["Білім беру философиясы ғылыми білімдердің пәнаралық саласы.","Философия саласы","Қолданбалы философия","Педагогика саласы","Әдіснамалық оқулар"],"c":0},{"n":2,"q":"Білім беру философиясының функциялары:","qt":"Білім беру философиясының функциялары:","a":["Анықтаушылық","Теориялық және практикалық","Қолданбалық","Зерттеушілік","Сипаттаушылық және түсіндірушілік."],"at":["Анықтаушылық","Теориялық және практикалық","Қолданбалық","Зерттеушілік","Сипаттаушылық және түсіндірушілік."],"c":4},{"n":3,"q":"«Білім беру» ұғымының мазмұндық аспектілері: білім беру-","qt":"«Білім беру» ұғымының мазмұндық аспектілері: білім беру-","a":["Құндылық.","Әлеуметтендіру","Дамыту","Танымдық","Тәрбие"],"at":["Құндылық.","Әлеуметтендіру","Дамыту","Танымдық","Тәрбие"],"c":0},{"n":4,"q":"Білім берудің құндылық сипаттамалары өзара байланысқан үш бөліктерді қарастырады: білім беру - құндылық","qt":"Білім берудің құндылық сипаттамалары өзара байланысқан үш бөліктерді қарастырады: білім беру - құндылық","a":["Педагогикалық","Дамытушылық","Танымдық","Жүйелік","Мемлекеттік."],"at":["Педагогикалық","Дамытушылық","Танымдық","Жүйелік","Мемлекеттік."],"c":4},{"n":5,"q":"Педагогтың кәсіптік- педагогикалық бағытының ең басты шарты","qt":"Педагогтың кәсіптік- педагогикалық бағытының ең басты шарты","a":["Педагогтың іскерлігі","Педагогтың еңбекқорлығы","Педагогтың білімі","Педагогтың өмірлік тәжірибесі","Педагогтың абыройы."],"at":["Педагогтың іскерлігі","Педагогтың еңбекқорлығы","Педагогтың білімі","Педагогтың өмірлік тәжірибесі","Педагогтың абыройы."],"c":4},{"n":6,"q":"Бұл педагогикалық іс - әрекеттің түрі оқушылардың дамуы және тәрбиелік деңгейін орнықтырумен байланысты.","qt":"Бұл педагогикалық іс - әрекеттің түрі оқушылардың дамуы және тәрбиелік деңгейін орнықтырумен байланысты.","a":["Ұйымдастырушылық","Аналитикалық – бағалаушылық","Конструктиыті – жоспарлы","Ақпараттық","Диагностикалық."],"at":["Ұйымдастырушылық","Аналитикалық – бағалаушылық","Конструктиыті – жоспарлы","Ақпараттық","Диагностикалық."],"c":4},{"n":7,"q":"«Құзыреттілік – ол тұлғаның оқыту және әлеуметтену процестері барысында меңгерген білім мен тәжірибеге негізделген, оның жалпы қабілеті мен іс-әрекетке даярлығы ретінде айқындалатын, тұлғаның кіріктірілген қасиеті» - деп қарастырған қай ғалым","qt":"«Құзыреттілік – ол тұлғаның оқыту және әлеуметтену процестері барысында меңгерген білім мен тәжірибеге негізделген, оның жалпы қабілеті мен іс-әрекетке даярлығы ретінде айқындалатын, тұлғаның кіріктірілген қасиеті» - деп қарастырған қай ғалым","a":["В.А.Сластенин","Г.С.Жармекова","В.С.Кукушкин","Ш.Таубаева.","В.А. Мижериков"],"at":["В.А.Сластенин","Г.С.Жармекова","В.С.Кукушкин","Ш.Таубаева.","В.А. Мижериков"],"c":3},{"n":8,"q":"Педагогикалық қарым-қатынас стилі дегеніміз:","qt":"Педагогикалық қарым-қатынас стилі дегеніміз:","a":["Оқушының ішкі психологиялық позициясын түсінбеу","Қарым-қатынас жасап отырған оқушылардың мінездеріндегі жеке типологиялық ерекшеліктерді ескеру","Педагогикалық міндеттерге сәйкес қарым-қатынасты құрастыра және өзгерте алмау","Өзінің психикалық жағдайын басқара алмау","Педагог пен оқушы арасындағы қарым-қатынастың жеке типологиялық ерекшеліктерін білдіретін қарым-қатынастың сыртқы көрінісі."],"at":["Оқушының ішкі психологиялық позициясын түсінбеу","Қарым-қатынас жасап отырған оқушылардың мінездеріндегі жеке типологиялық ерекшеліктерді ескеру","Педагогикалық міндеттерге сәйкес қарым-қатынасты құрастыра және өзгерте алмау","Өзінің психикалық жағдайын басқара алмау","Педагог пен оқушы арасындағы қарым-қатынастың жеке типологиялық ерекшеліктерін білдіретін қарым-қатынастың сыртқы көрінісі."],"c":4},{"n":9,"q":"Педагогикалық техника:","qt":"Педагогикалық техника:","a":["Нақты педагогикалық іс-әрекетке дайындау","Мұғалімнің өзін-өзі басқара алу іскерліктері мен өзара әрекеттесу іскерліктерінің жиынтығы.","Тұлғаның білім беру қажеттеліктерін өтеу мақсатындағы педагогикалық білім беру мекемелерінің атқаратын іс-әрекеті","Өзінің игерген теориялық білімін іс-тәжірибеде қолдану","Бұл оқу міндеттерін шешу құралы"],"at":["Нақты педагогикалық іс-әрекетке дайындау","Мұғалімнің өзін-өзі басқара алу іскерліктері мен өзара әрекеттесу іскерліктерінің жиынтығы.","Тұлғаның білім беру қажеттеліктерін өтеу мақсатындағы педагогикалық білім беру мекемелерінің атқаратын іс-әрекеті","Өзінің игерген теориялық білімін іс-тәжірибеде қолдану","Бұл оқу міндеттерін шешу құралы"],"c":1},{"n":10,"q":"Педагогика ғылымының зерттеу объектісі:","qt":"Педагогика ғылымының зерттеу объектісі:","a":["Жеке тұлғаның даму процесі","Мемлекеттің білім беру жүйесі","Оқушылар ұжымы","Арнайы ұйымдастырылған педагогикалық процесс","Қоршаған педагогикалық шындық."],"at":["Жеке тұлғаның даму процесі","Мемлекеттің білім беру жүйесі","Оқушылар ұжымы","Арнайы ұйымдастырылған педагогикалық процесс","Қоршаған педагогикалық шындық."],"c":4},{"n":11,"q":"Педагогика ғылымының зерттеу пәні","qt":"Педагогика ғылымының зерттеу пәні","a":["Педагогикалық процесс.","Жеке тұлғаның даму процесі","Білім беру жүйесі","Оқушылар ұжымын қалыптастыруға бағытталған педагог іс-әрекеті","Педагог тұлғасы"],"at":["Педагогикалық процесс.","Жеке тұлғаның даму процесі","Білім беру жүйесі","Оқушылар ұжымын қалыптастыруға бағытталған педагог іс-әрекеті","Педагог тұлғасы"],"c":0},{"n":12,"q":"Педагогика ғылымының негізгі категориялары","qt":"Педагогика ғылымының негізгі категориялары","a":["Тәрбие, оқыту, білім беру, педагогикалық процесс.","Педагог, тәрбиеленуші, мектеп","Дамыту, қалыптастыру","Оқыту процесі, тәрбиелеу процесі","Оқу, сабақ беру"],"at":["Тәрбие, оқыту, білім беру, педагогикалық процесс.","Педагог, тәрбиеленуші, мектеп","Дамыту, қалыптастыру","Оқыту процесі, тәрбиелеу процесі","Оқу, сабақ беру"],"c":0},{"n":13,"q":"Педагогика ғылымының функциялары","qt":"Педагогика ғылымының функциялары","a":["Ғылыми-теориялық, технологиялық.","Оқыту, тәрбиелеу заңдылықтарын ашу","Зерттеу нәтижелерін практикаға енгізу","Педагогикалық озық тәжірибені қорыту, игеру және тарату","Оқыту, тәрбиелеу принциптерін құру"],"at":["Ғылыми-теориялық, технологиялық.","Оқыту, тәрбиелеу заңдылықтарын ашу","Зерттеу нәтижелерін практикаға енгізу","Педагогикалық озық тәжірибені қорыту, игеру және тарату","Оқыту, тәрбиелеу принциптерін құру"],"c":0},{"n":14,"q":"Адамзат дәуірінің әр даму кезеңдеріндегі тәрбие және білім беру теориясы мен практикасын зерттейтін педагогика ғылымымының саласы","qt":"Адамзат дәуірінің әр даму кезеңдеріндегі тәрбие және білім беру теориясы мен практикасын зерттейтін педагогика ғылымымының саласы","a":["Салыстырмалы педагогика","Әлеуметтік педагогика","Коррекциялық педагогика","Педагогика тарихы.","Жалпы педагогика"],"at":["Салыстырмалы педагогика","Әлеуметтік педагогика","Коррекциялық педагогика","Педагогика тарихы.","Жалпы педагогика"],"c":3},{"n":15,"q":"Жалпы педагогика бөлімдері","qt":"Жалпы педагогика бөлімдері","a":["Педагогикалық психология, таным теориясы","Әлеуметтік педагогика, педагогика тарихы, әскери педагогика","Жалпы негіздері, тәрбие теориясы, дидактика, мектептану.","Мектепке дейінгі педагогика, мектеп педагогикасы, үлкендер педагогикасы","Логопедия, сурдопедагогика, тифлопедагогика, олигофренопедагогика"],"at":["Педагогикалық психология, таным теориясы","Әлеуметтік педагогика, педагогика тарихы, әскери педагогика","Жалпы негіздері, тәрбие теориясы, дидактика, мектептану.","Мектепке дейінгі педагогика, мектеп педагогикасы, үлкендер педагогикасы","Логопедия, сурдопедагогика, тифлопедагогика, олигофренопедагогика"],"c":2},{"n":16,"q":"Психикалық дамуында ауытқушылық бар балаларды оқытумен және тәрбиелеумен айналысатын педагогика саласы","qt":"Психикалық дамуында ауытқушылық бар балаларды оқытумен және тәрбиелеумен айналысатын педагогика саласы","a":["Валеология","Салыстырмалы педагогика","Әлеуметтік педагогика","Олигофренопедагогика.","Этнопедагогика"],"at":["Валеология","Салыстырмалы педагогика","Әлеуметтік педагогика","Олигофренопедагогика.","Этнопедагогика"],"c":3},{"n":17,"q":"Әр елдердің білім беру жүйелерінің қызметтерін және дамуын зерттейтін педагогика ғылымы саласы","qt":"Әр елдердің білім беру жүйелерінің қызметтерін және дамуын зерттейтін педагогика ғылымы саласы","a":["Этнопедагогика","Педагогика тарихы","Салыстырмалы педагогика.","Логопедия","Мектеп педагогикасы"],"at":["Этнопедагогика","Педагогика тарихы","Салыстырмалы педагогика.","Логопедия","Мектеп педагогикасы"],"c":2},{"n":18,"q":"Педагогика ғылымының пайда болу себебі","qt":"Педагогика ғылымының пайда болу себебі","a":["Ғылыми-техникалық прогресс","Тәрбие маңызының артуы","Тәрбие мақсатының өзгеруі","Адамды өмірге дайындау қажеттілігі.","Барлық жауаптар дүрыс"],"at":["Ғылыми-техникалық прогресс","Тәрбие маңызының артуы","Тәрбие мақсатының өзгеруі","Адамды өмірге дайындау қажеттілігі.","Барлық жауаптар дүрыс"],"c":3},{"n":19,"q":"Ғылым ретінде педагогиканың негізін қалаған","qt":"Ғылым ретінде педагогиканың негізін қалаған","a":["Сократ","А.С.Макаренко","Ж.Ж.Руссо","Д.Локк","Я.А.Коменский."],"at":["Сократ","А.С.Макаренко","Ж.Ж.Руссо","Д.Локк","Я.А.Коменский."],"c":4},{"n":20,"q":"Тұлға дамуы – бұл","qt":"Тұлға дамуы – бұл","a":["Адам организміндегі сандық өзгерістер","Білімдер, іскерліктер және творчестволық іс-әрекеттер әдістерін игеру","Адамның дене, психикалық және рухани сипаттамаларының сандық және сапалық өзгерістері.","Тәрбие ықпалымен жеке адамның әлеуметтік қасиеттерге ие болуы","Ескінің жоғалуы, жаңаның пайда болуы"],"at":["Адам организміндегі сандық өзгерістер","Білімдер, іскерліктер және творчестволық іс-әрекеттер әдістерін игеру","Адамның дене, психикалық және рухани сипаттамаларының сандық және сапалық өзгерістері.","Тәрбие ықпалымен жеке адамның әлеуметтік қасиеттерге ие болуы","Ескінің жоғалуы, жаңаның пайда болуы"],"c":2},{"n":21,"q":"Оқушы қабілеттерін дамыту","qt":"Оқушы қабілеттерін дамыту","a":["Табиғи нышандардан тәуелді","Игерген білімдер, іскерліктер көлемінен тәуелді","Оқыған кітаптар санынан тәуелді","Құрдастарымен, үлкендермен қарым-қатынасқа түсуінен тәуелді","Оқу-тәрбие процесін мақсатты ұйымдастырудан және іске асырудан тәуелді."],"at":["Табиғи нышандардан тәуелді","Игерген білімдер, іскерліктер көлемінен тәуелді","Оқыған кітаптар санынан тәуелді","Құрдастарымен, үлкендермен қарым-қатынасқа түсуінен тәуелді","Оқу-тәрбие процесін мақсатты ұйымдастырудан және іске асырудан тәуелді."],"c":4},{"n":22,"q":"Тұлға дамуында қоршаған ортаны шешуші фактор деп қарастыратындар","qt":"Тұлға дамуында қоршаған ортаны шешуші фактор деп қарастыратындар","a":["Бихевиористер","Прагматиктер","Әлеуметтік бағыт өкідері.","Биологиялық бағыт өкілдері","Экзистенциалистер"],"at":["Бихевиористер","Прагматиктер","Әлеуметтік бағыт өкідері.","Биологиялық бағыт өкілдері","Экзистенциалистер"],"c":2},{"n":23,"q":"Тұлға – бұл","qt":"Тұлға – бұл","a":["Жеке адам","Саналы және ойлай білетін адам","Бір адамды екінші адамнан айыратын ерекшелік","Оның әлеуметтік мәнін көрсететін қасиеттер жиынтығы.","Тірі организмің дамуының ең жоғары деңгейі"],"at":["Жеке адам","Саналы және ойлай білетін адам","Бір адамды екінші адамнан айыратын ерекшелік","Оның әлеуметтік мәнін көрсететін қасиеттер жиынтығы.","Тірі организмің дамуының ең жоғары деңгейі"],"c":3},{"n":24,"q":"Қандай қасиеттер ата-анадан балаға туғаннан беріледі","qt":"Қандай қасиеттер ата-анадан балаға туғаннан беріледі","a":["Әлеуметтік тәжірибе","Адамгершілік қасиеттер","Арнайы қабілеттер","Барлық жауаптар дұрыс","Қабілеттер дамуының негізі – нышандар."],"at":["Әлеуметтік тәжірибе","Адамгершілік қасиеттер","Арнайы қабілеттер","Барлық жауаптар дұрыс","Қабілеттер дамуының негізі – нышандар."],"c":4},{"n":25,"q":"Тұлға дамуының негізгі факторлары","qt":"Тұлға дамуының негізгі факторлары","a":["Тәрбие, қоршаған орта, тұқымқуалаушылық, іс-әрекет.","Ойын, оқу,еңбек","Отбасы, мектеп, әлеуметтік орта","Білім, іскерлік, дағды","Барлық жауаптар дұрыс"],"at":["Тәрбие, қоршаған орта, тұқымқуалаушылық, іс-әрекет.","Ойын, оқу,еңбек","Отбасы, мектеп, әлеуметтік орта","Білім, іскерлік, дағды","Барлық жауаптар дұрыс"],"c":0},{"n":26,"q":"Өмір сүру және іс-әрекет барысында тұлғаның биологиялық және рухани өсуі","qt":"Өмір сүру және іс-әрекет барысында тұлғаның биологиялық және рухани өсуі","a":["Тәрбие","Даму","Қалыптасу.","Білім беру","Оқыту"],"at":["Тәрбие","Даму","Қалыптасу.","Білім беру","Оқыту"],"c":2},{"n":27,"q":"Тұлға дамуының қандай факторы мақсатты және ол қоғам мақсатына сәйкес әсер етеді","qt":"Тұлға дамуының қандай факторы мақсатты және ол қоғам мақсатына сәйкес әсер етеді","a":["Тұқымқуалаушылық","Географиялық орта","Отбасы","Тәрбие.","Мектептегі орта"],"at":["Тұқымқуалаушылық","Географиялық орта","Отбасы","Тәрбие.","Мектептегі орта"],"c":3},{"n":28,"q":"Тұлға қалыптасуына ең аз әсер етеді","qt":"Тұлға қалыптасуына ең аз әсер етеді","a":["Әлеуметтік орта","Тәрбие","Тұқымқуалаушылық","Географиялық орта.","Тұлға іс-әрекеті"],"at":["Әлеуметтік орта","Тәрбие","Тұқымқуалаушылық","Географиялық орта.","Тұлға іс-әрекеті"],"c":3},{"n":29,"q":"Жасөспірімнің дене, ішінара психикалық жедел дамуы","qt":"Жасөспірімнің дене, ішінара психикалық жедел дамуы","a":["Әлеуметтену","Индивидуализация","Өзін-өзі тәрбиелеу","Барлық жауаптар дұрыс","Акселерация."],"at":["Әлеуметтену","Индивидуализация","Өзін-өзі тәрбиелеу","Барлық жауаптар дұрыс","Акселерация."],"c":4},{"n":30,"q":"Бала организмінің күрт өсуі және дамуы, жыныстық жетілуі қандай кезеңде жүреді","qt":"Бала организмінің күрт өсуі және дамуы, жыныстық жетілуі қандай кезеңде жүреді","a":["Жеткіншек.","Сәбилік","Мектеп жасына дейінгі","Мектеп жасынан кейінгі","Бастауыш сынып жасында"],"at":["Жеткіншек.","Сәбилік","Мектеп жасына дейінгі","Мектеп жасынан кейінгі","Бастауыш сынып жасында"],"c":0},{"n":31,"q":"Педагогика әдіснамасы","qt":"Педагогика әдіснамасы","a":["Зерттеу міндеттерін шешу жолдарын көрсетеді","Зерттеушінің зерттелетін құбылысқа деген көзқарасы","Зерттерлетін педагогикалық құбылыстың объективті қасиеттерін көрсететін заңдылықтар","Іс-әрекетке қойылатын талап, негізгі ереже","Педагогикалық теорияның құрылымы және негіздері, ғылыми-танымдық іс-әрекеттерді құрудың принциптері, формалары және әдістері туралы оқу."],"at":["Зерттеу міндеттерін шешу жолдарын көрсетеді","Зерттеушінің зерттелетін құбылысқа деген көзқарасы","Зерттерлетін педагогикалық құбылыстың объективті қасиеттерін көрсететін заңдылықтар","Іс-әрекетке қойылатын талап, негізгі ереже","Педагогикалық теорияның құрылымы және негіздері, ғылыми-танымдық іс-әрекеттерді құрудың принциптері, формалары және әдістері туралы оқу."],"c":4},{"n":32,"q":"Зерттелетін объект туралы нақты деректер алу үшін қолданылатын педагогикалық құбылыстарды мақсатты түрде қабылдау","qt":"Зерттелетін объект туралы нақты деректер алу үшін қолданылатын педагогикалық құбылыстарды мақсатты түрде қабылдау","a":["Сауал-сұрақ әдісі","Эксперимент","Әңгімелесу әдісі","Интервью алу","Бақылау әдісі."],"at":["Сауал-сұрақ әдісі","Эксперимент","Әңгімелесу әдісі","Интервью алу","Бақылау әдісі."],"c":4},{"n":33,"q":"Ғылыми-педагогикалық зерттеу әдісі ретіндегі бақылау","qt":"Ғылыми-педагогикалық зерттеу әдісі ретіндегі бақылау","a":["Жақсы жұмыс істегендерді мадақтау мақсатымен сенбілік кезінде сынып оқушыларын бақылау","Бақылау жұмысын орындау барысында мұғалімнің оқушылар тәртібін бақылауы","Оқушылар мен педагогтің тәжірибе алаңында өсімдіктің өсуін бақылаулары","Алдын-ала анықталған мақсатпен белгілі бір схема бойынша оқушылардың іс-әрекетін бақылау, деректерді тіркеу және өңдеу.","Барлық жауап дұрыс"],"at":["Жақсы жұмыс істегендерді мадақтау мақсатымен сенбілік кезінде сынып оқушыларын бақылау","Бақылау жұмысын орындау барысында мұғалімнің оқушылар тәртібін бақылауы","Оқушылар мен педагогтің тәжірибе алаңында өсімдіктің өсуін бақылаулары","Алдын-ала анықталған мақсатпен белгілі бір схема бойынша оқушылардың іс-әрекетін бақылау, деректерді тіркеу және өңдеу.","Барлық жауап дұрыс"],"c":3},{"n":34,"q":"Басқа жағдайда жүретін тәжірибемен немесе бақылаушы объектімен салыстырылатын,педагогикалық процесті өңдеп, ғылыми қойылған тәжірибе","qt":"Басқа жағдайда жүретін тәжірибемен немесе бақылаушы объектімен салыстырылатын,педагогикалық процесті өңдеп, ғылыми қойылған тәжірибе","a":["Бақылау","Тәжірибені зерттеу","Эксперимент.","Педагогикалық процесс","Экспертиза"],"at":["Бақылау","Тәжірибені зерттеу","Эксперимент.","Педагогикалық процесс","Экспертиза"],"c":2},{"n":35,"q":"Педагогикадағы табиғи эксперимент","qt":"Педагогикадағы табиғи эксперимент","a":["Зерттеу гипотезасын арнайы лабораториялық жағдайда тексеру","Гипотезасыз жалпы тексеру","Педагогикалық процестің жүру жағдайына өзгеріс енгізу арқылы зерттеу гипотезасын тексеру","Қалыптасқан педагогикалық процесті тексеру","Оқу-тәрбие процесін бұзбай зерттеу гипотезасын тексеру."],"at":["Зерттеу гипотезасын арнайы лабораториялық жағдайда тексеру","Гипотезасыз жалпы тексеру","Педагогикалық процестің жүру жағдайына өзгеріс енгізу арқылы зерттеу гипотезасын тексеру","Қалыптасқан педагогикалық процесті тексеру","Оқу-тәрбие процесін бұзбай зерттеу гипотезасын тексеру."],"c":4},{"n":36,"q":"Педагогикалық процестегі қалыптасқан жағдайды анықтайтын эксперимент түрі","qt":"Педагогикалық процестегі қалыптасқан жағдайды анықтайтын эксперимент түрі","a":["Табиғи эксперимент","Қалыптастыру эксперименті","Лабораториялық эксперимент","Ойша эксперимент","Айқындаушы эксперимент."],"at":["Табиғи эксперимент","Қалыптастыру эксперименті","Лабораториялық эксперимент","Ойша эксперимент","Айқындаушы эксперимент."],"c":4},{"n":37,"q":"Сауал-сұрақ әдісі","qt":"Сауал-сұрақ әдісі","a":["Анкета жүргізу.","Мектеп құжаттарын тексеру","Бақылау","Теориялық талдау","Эксперттік бағалар беру"],"at":["Анкета жүргізу.","Мектеп құжаттарын тексеру","Бақылау","Теориялық талдау","Эксперттік бағалар беру"],"c":0},{"n":38,"q":"Оқушылардың шығармаларын, творчестволық, практикалық жұмыстарын және т.б.зерттеушінің талдауы","qt":"Оқушылардың шығармаларын, творчестволық, практикалық жұмыстарын және т.б.зерттеушінің талдауы","a":["Эксперимент","Іс-әрекет өнімдерін зерттеу.","Бақыла","Сауал-сұрақ әдісі","Мектеп құжаттарын тексеру"],"at":["Эксперимент","Іс-әрекет өнімдерін зерттеу.","Бақыла","Сауал-сұрақ әдісі","Мектеп құжаттарын тексеру"],"c":1},{"n":39,"q":"Зерттелетін құбылыстар арасындағы сандақ тәуелділіктерді анықтау, эксперимент және сауал сұрақ барысында алынған нәтижелерді өңдеу үшін қолданылатын әдіс","qt":"Зерттелетін құбылыстар арасындағы сандақ тәуелділіктерді анықтау, эксперимент және сауал сұрақ барысында алынған нәтижелерді өңдеу үшін қолданылатын әдіс","a":["Статистикалық әдіс.","Теориялық анализ","Индуктивтік әдіс","Дедуктивтік әдіс","Тест"],"at":["Статистикалық әдіс.","Теориялық анализ","Индуктивтік әдіс","Дедуктивтік әдіс","Тест"],"c":0},{"n":40,"q":"Арнайы ұйымдастырылған педагог пен тәрбиеленушілердің мақсатты өзара қимылдары","qt":"Арнайы ұйымдастырылған педагог пен тәрбиеленушілердің мақсатты өзара қимылдары","a":["Оқыту процесі","Тәрбие процесі","Оқу-тәрбие процесі","Мектептегі тәрбие жұмыстарының бағыттары","Педагогикалық процесс."],"at":["Оқыту процесі","Тәрбие процесі","Оқу-тәрбие процесі","Мектептегі тәрбие жұмыстарының бағыттары","Педагогикалық процесс."],"c":4},{"n":41,"q":"Тұлғаның «қалыптасу сәті» (педагогикалық жағдай)","qt":"Тұлғаның «қалыптасу сәті» (педагогикалық жағдай)","a":["Іскерліктер, дағдылар қалыптастыру негізі","Педагогикалық процестің компоненттері","Оқыту процесінің элементарлық бөлігі","Тәрбие процесінің элементарлық бөлігі","Педагогикалық процестің элементарлық бөлігі."],"at":["Іскерліктер, дағдылар қалыптастыру негізі","Педагогикалық процестің компоненттері","Оқыту процесінің элементарлық бөлігі","Тәрбие процесінің элементарлық бөлігі","Педагогикалық процестің элементарлық бөлігі."],"c":4},{"n":42,"q":"Педагогикалық процестің функциялары","qt":"Педагогикалық процестің функциялары","a":["Педагогикалық құбылыстардың заңдылықтарын ашу, теория құру, технология жасау","Білім беру орындарының жұмысын реттеу","Озық педагогикалық тәжірибені қорыту, тарату","Білім беру, тәрбиелеу, дамыту.","Барлық жауаптар дұрыс"],"at":["Педагогикалық құбылыстардың заңдылықтарын ашу, теория құру, технология жасау","Білім беру орындарының жұмысын реттеу","Озық педагогикалық тәжірибені қорыту, тарату","Білім беру, тәрбиелеу, дамыту.","Барлық жауаптар дұрыс"],"c":3},{"n":43,"q":"Педагогикалық процестің тұтастығы","qt":"Педагогикалық процестің тұтастығы","a":["Отбасы мектеп және басқа да әлеуметтік институттардың ынтымақтастығы","Оқыту және тәрбие процестерінің өзара байланысы","Педагог пен оқушылардың өзара бірлескен әрекеттері","Педагогикалық процестің функцияларының бірлікте іске асырылуы.","Барлық жауаптар дұрыс"],"at":["Отбасы мектеп және басқа да әлеуметтік институттардың ынтымақтастығы","Оқыту және тәрбие процестерінің өзара байланысы","Педагог пен оқушылардың өзара бірлескен әрекеттері","Педагогикалық процестің функцияларының бірлікте іске асырылуы.","Барлық жауаптар дұрыс"],"c":3},{"n":44,"q":"Педагогикалық процестің компоненттері","qt":"Педагогикалық процестің компоненттері","a":["Мақсат, міндет, мазмұн, әдіс, форма, нәтиже.","Педагогтер, оқушылар","Бала-бақша, мектеп, жоғары оқу орындары","Оқыту, тәрбиелеу, дамыту","Оқыту бағдарламалары, оқулықтар, оқу жоспары"],"at":["Мақсат, міндет, мазмұн, әдіс, форма, нәтиже.","Педагогтер, оқушылар","Бала-бақша, мектеп, жоғары оқу орындары","Оқыту, тәрбиелеу, дамыту","Оқыту бағдарламалары, оқулықтар, оқу жоспары"],"c":0},{"n":45,"q":"Педагогикалық процестің қозғаушы күштері","qt":"Педагогикалық процестің қозғаушы күштері","a":["Жаңашыл-педагогтар","Жаңа педагогикалық технологияларды қолдану","Педагогикалық зерттеулер","Педагогикалық процесте туындайтын қарама-қайшылықтар.","Озық педагогикалық тәжірибені практикаға енгізу"],"at":["Жаңашыл-педагогтар","Жаңа педагогикалық технологияларды қолдану","Педагогикалық зерттеулер","Педагогикалық процесте туындайтын қарама-қайшылықтар.","Озық педагогикалық тәжірибені практикаға енгізу"],"c":3},{"n":46,"q":"Педагогикалық процестің заңдылықтары","qt":"Педагогикалық процестің заңдылықтары","a":["Педагогикалық процесті ұйымдастыруға қойылатын талаптар","Педагогикалық процестің ережелері","Педагогикалық процестің принциптерінен туындайды","Барлық жауаптар дұрыс","Педагогикалық құбылыстар арасындағы тұрақты, қайталанатын, объективті байланыстар."],"at":["Педагогикалық процесті ұйымдастыруға қойылатын талаптар","Педагогикалық процестің ережелері","Педагогикалық процестің принциптерінен туындайды","Барлық жауаптар дұрыс","Педагогикалық құбылыстар арасындағы тұрақты, қайталанатын, объективті байланыстар."],"c":4},{"n":47,"q":"Оқыту процесінің құрылымдық компонентіне жатпайды","qt":"Оқыту процесінің құрылымдық компонентіне жатпайды","a":["Оқыту мақсаты","Оқыту нәтижесі","Оқыту әдістері","Оқыту құралдары","Оқыту заңдылықтары."],"at":["Оқыту мақсаты","Оқыту нәтижесі","Оқыту әдістері","Оқыту құралдары","Оқыту заңдылықтары."],"c":4},{"n":48,"q":"Тәрбие мақсаты – бұл","qt":"Тәрбие мақсаты – бұл","a":["Тәрбиеленушінің не нәрсеге ұмтылатыны","Тәрбие барысында алынатын нәтиже","Тәрбиенің не нәрсеге ұмтылатыны.","Тәрбие іс-шарасының нәтижесі","Оқушының даму деңгейі"],"at":["Тәрбиеленушінің не нәрсеге ұмтылатыны","Тәрбие барысында алынатын нәтиже","Тәрбиенің не нәрсеге ұмтылатыны.","Тәрбие іс-шарасының нәтижесі","Оқушының даму деңгейі"],"c":2},{"n":49,"q":"Тәрбие мақсатын анықтайтын негізгі фактор","qt":"Тәрбие мақсатын анықтайтын негізгі фактор","a":["Ата-аналар","Педагогтер","Педагогикалық процестің мүмкіндіктері","Оқушылардың қажеттіліктері","Мемлекет идеологиясы, саясаты."],"at":["Ата-аналар","Педагогтер","Педагогикалық процестің мүмкіндіктері","Оқушылардың қажеттіліктері","Мемлекет идеологиясы, саясаты."],"c":4},{"n":50,"q":"Тәрбиенің жалпы мақсаты","qt":"Тәрбиенің жалпы мақсаты","a":["Азамат тәрбиелеу","Отбасын тәрбиелеу","Еңбекші адамды тәрбиелеу","Жан-жақты, гармониялы дамыған тұлғаны қалыптастыру.","Белсенді тұлға тәрбиелеу"],"at":["Азамат тәрбиелеу","Отбасын тәрбиелеу","Еңбекші адамды тәрбиелеу","Жан-жақты, гармониялы дамыған тұлғаны қалыптастыру.","Белсенді тұлға тәрбиелеу"],"c":3},{"n":51,"q":"Әлемге деген философиялық, әлеуметтік-саяси, адамгершілік және саяси білімдер,көзқарастар, сенімдер жүйесі","qt":"Әлемге деген философиялық, әлеуметтік-саяси, адамгершілік және саяси білімдер,көзқарастар, сенімдер жүйесі","a":["Білім беру мазмұны","Ғылымдар жүйесі","Әлеуметтік тәжірибе","Ғылыми дүниетаным.","Оқыту нәтижесі"],"at":["Білім беру мазмұны","Ғылымдар жүйесі","Әлеуметтік тәжірибе","Ғылыми дүниетаным.","Оқыту нәтижесі"],"c":3},{"n":52,"q":"Ғылыми білімдер жүйесі, көзқарастар, сенімдер және адам идеалы – бұл","qt":"Ғылыми білімдер жүйесі, көзқарастар, сенімдер және адам идеалы – бұл","a":["Дүниетаным қалыптастыру құралдары","Тәрбие мазмұны","Дүниетаным компоненттері.","Дүниетаным формалары","Барлық жауаптар дұрыс"],"at":["Дүниетаным қалыптастыру құралдары","Тәрбие мазмұны","Дүниетаным компоненттері.","Дүниетаным формалары","Барлық жауаптар дұрыс"],"c":2},{"n":53,"q":"Педагогика ғылымында тәрбиенің әртүрлі анықтамаларының болуы","qt":"Педагогика ғылымында тәрбиенің әртүрлі анықтамаларының болуы","a":["Тәрбиенің көп аспектілігінен туындайды.","Педагогика ғылымындағы тәрбие проблемасының шешілгендігінің айғағы","Әртүрлі анықтамаларының болуы педагогиканың дамыған ғылым екенін көрсетеді","Ғылыми түсінікті күнделікті өмірлік түсініктен айыру үшін","Барлық жауаптар дұрыс"],"at":["Тәрбиенің көп аспектілігінен туындайды.","Педагогика ғылымындағы тәрбие проблемасының шешілгендігінің айғағы","Әртүрлі анықтамаларының болуы педагогиканың дамыған ғылым екенін көрсетеді","Ғылыми түсінікті күнделікті өмірлік түсініктен айыру үшін","Барлық жауаптар дұрыс"],"c":0},{"n":54,"q":"Адамгершілік тәрбиесі – бұл","qt":"Адамгершілік тәрбиесі – бұл","a":["Адамгершілік санасын қаалыптастыру процесі","Адамгешілік қасиеттер, адамгершілік мінез сипаттары, жұріс-тұрыс дағдылары мен әдеттерін қалыптастыру процесі.","Мораль туралы білімдерді беру процесі","Моральдік принциптер жүйесімен таныстыру","Адамгершілік идеалын құру"],"at":["Адамгершілік санасын қаалыптастыру процесі","Адамгешілік қасиеттер, адамгершілік мінез сипаттары, жұріс-тұрыс дағдылары мен әдеттерін қалыптастыру процесі.","Мораль туралы білімдерді беру процесі","Моральдік принциптер жүйесімен таныстыру","Адамгершілік идеалын құру"],"c":1},{"n":55,"q":"Болмыстағы және өмірдегі сұлулық пен әдемілікті дұрыс қабылдау қабілетін қалыптастыру","qt":"Болмыстағы және өмірдегі сұлулық пен әдемілікті дұрыс қабылдау қабілетін қалыптастыру","a":["Адамгершілік тәрбиесі","Дене тәрбиесі","Экологиялық тәрбиесі","Еңбек тәрбиесі","Эстетикалық тәрбиесі."],"at":["Адамгершілік тәрбиесі","Дене тәрбиесі","Экологиялық тәрбиесі","Еңбек тәрбиесі","Эстетикалық тәрбиесі."],"c":4},{"n":56,"q":"Мақсатты, жоспарлы ұйымдастырылған тұлғаны қалыптастыру процесі","qt":"Мақсатты, жоспарлы ұйымдастырылған тұлғаны қалыптастыру процесі","a":["Сабақ беру","Оқыту","Оқу","Даму","Тәрбиелеу."],"at":["Сабақ беру","Оқыту","Оқу","Даму","Тәрбиелеу."],"c":4},{"n":57,"q":"Авторитарлы, демократиялы, либералды және еркін тәрбие","qt":"Авторитарлы, демократиялы, либералды және еркін тәрбие","a":["Тәрбие мазмұны","Мектептегі тәрбие жұмыстарының бағыты","Қарым-қатынас стильдері бойынша жіктеу.","Институционалдық белгі бойынша жіктеу","Негізге алынған философиялық концепция бойынша жіктеу"],"at":["Тәрбие мазмұны","Мектептегі тәрбие жұмыстарының бағыты","Қарым-қатынас стильдері бойынша жіктеу.","Институционалдық белгі бойынша жіктеу","Негізге алынған философиялық концепция бойынша жіктеу"],"c":2},{"n":58,"q":"Адамгершілік, ақыл-ой,","qt":"Адамгершілік, ақыл-ой,","a":["Тәрбие мақсаты","Тәрбие моделі","Тәрбие бағыттары.","Тәрбие құралдары","Тәрбие жүйесі еңбек және дене тәрбиелері"],"at":["Тәрбие мақсаты","Тәрбие моделі","Тәрбие бағыттары.","Тәрбие құралдары","Тәрбие жүйесі еңбек және дене тәрбиелері"],"c":2},{"n":59,"q":"Тұлғаның даму деңгейінің педагог қойған мақсатқа сәйкестігі","qt":"Тұлғаның даму деңгейінің педагог қойған мақсатқа сәйкестігі","a":["Тәрбиелену мүмкіндігі","Тәрбиелеу критериі","Тәрбие диагностикасы","Тәрбиелілігі.","Тәрбиелік көрсеткіштері"],"at":["Тәрбиелену мүмкіндігі","Тәрбиелеу критериі","Тәрбие диагностикасы","Тәрбиелілігі.","Тәрбиелік көрсеткіштері"],"c":3},{"n":60,"q":"Қоршаған табиғи ортаға оң көзқарасты, жауапкершілікті тәрбиелеу","qt":"Қоршаған табиғи ортаға оң көзқарасты, жауапкершілікті тәрбиелеу","a":["Еңбек тәрбиесі міндеті","Адамгершілік тәрбие міндеті","Экономикалық тәрбие міндеті","Азаматтық тәрбие міндеті","Экологиялық тәрбие міндеті."],"at":["Еңбек тәрбиесі міндеті","Адамгершілік тәрбие міндеті","Экономикалық тәрбие міндеті","Азаматтық тәрбие міндеті","Экологиялық тәрбие міндеті."],"c":4},{"n":61,"q":"Тәрбие процесінің қозғаушы күші","qt":"Тәрбие процесінің қозғаушы күші","a":["Тәрбие мақсаты мен міндеттері","Педагогтің талап қоюы","Педагогтің тәрбие міндеттеріне сәйкес тәрбие құралдарын таңдау білуі","Тәрбие процесінің қарама-қайшылықтары.","Педагогикалық зерттеулер"],"at":["Тәрбие мақсаты мен міндеттері","Педагогтің талап қоюы","Педагогтің тәрбие міндеттеріне сәйкес тәрбие құралдарын таңдау білуі","Тәрбие процесінің қарама-қайшылықтары.","Педагогикалық зерттеулер"],"c":3},{"n":62,"q":"Баланың денсаулығын шыңдау және оның денесінің дұрыс дамуын қамтамасыз ету мақсатымен жүретін тәрбие","qt":"Баланың денсаулығын шыңдау және оның денесінің дұрыс дамуын қамтамасыз ету мақсатымен жүретін тәрбие","a":["Дене тәрбиесі.","Валеология","Спортшы дайындау","Кәсіби спорт","Технология"],"at":["Дене тәрбиесі.","Валеология","Спортшы дайындау","Кәсіби спорт","Технология"],"c":0},{"n":63,"q":"Білім беру мазмұнын анықтау қандай сұраққа жауап береді","qt":"Білім беру мазмұнын анықтау қандай сұраққа жауап береді","a":["Қалай оқыту","Кімді оқыту","Нені оқыту.","Неге оқыту","Қашан оқыту"],"at":["Қалай оқыту","Кімді оқыту","Нені оқыту.","Неге оқыту","Қашан оқыту"],"c":2},{"n":64,"q":"Тәрбие процесіне арнайы қосылған заттар, жағдайлар","qt":"Тәрбие процесіне арнайы қосылған заттар, жағдайлар","a":["Тәрбие құралдары.","Орта әсері","Тұлға дамуының әлеуметтік жағдайы","Тәрбие әдістері","Тәрбие тәсілдері"],"at":["Тәрбие құралдары.","Орта әсері","Тұлға дамуының әлеуметтік жағдайы","Тәрбие әдістері","Тәрбие тәсілдері"],"c":0},{"n":65,"q":"Отбасы тәрбиесі, діни (конфессионалдық)тәрбие, мектеп тәрбиесі, мектептен тыс тәрбие Аталған тәрбие түрлері қандай белгіге байланысты топтастырылған","qt":"Отбасы тәрбиесі, діни (конфессионалдық)тәрбие, мектеп тәрбиесі, мектептен тыс тәрбие Аталған тәрбие түрлері қандай белгіге байланысты топтастырылған","a":["Мазмұны бойынша","Қарым-қатынас стилі бойынша","Оқыту-тәрбие жұмыстарының бағыттары бойынша","Тәрбие бағыттары бойынша","Институционалдық белгі бойынша."],"at":["Мазмұны бойынша","Қарым-қатынас стилі бойынша","Оқыту-тәрбие жұмыстарының бағыттары бойынша","Тәрбие бағыттары бойынша","Институционалдық белгі бойынша."],"c":4},{"n":66,"q":"Белгілі бір қасиеттерді қалыптастыру мақсатымен тәрбиеленушінің сезіміне, санасына, мінез-құлқына ықпал ету амалдары","qt":"Белгілі бір қасиеттерді қалыптастыру мақсатымен тәрбиеленушінің сезіміне, санасына, мінез-құлқына ықпал ету амалдары","a":["Тәрбие формасы","Тәрбие құралы","Тәрбие тәсілі","Тәрбие әдісі.","Дамуға басшылық жасау"],"at":["Тәрбие формасы","Тәрбие құралы","Тәрбие тәсілі","Тәрбие әдісі.","Дамуға басшылық жасау"],"c":3},{"n":67,"q":"Іс-әрекетті ұйымдастыру және жүріс-тұрысты қалыптастыру әдісі","qt":"Іс-әрекетті ұйымдастыру және жүріс-тұрысты қалыптастыру әдісі","a":["Әңгіме","Диспут","Үлгі-өнеге","Жаттығу.","Жарыс"],"at":["Әңгіме","Диспут","Үлгі-өнеге","Жаттығу.","Жарыс"],"c":3},{"n":68,"q":"Сананы қалыптастыру әдісі","qt":"Сананы қалыптастыру әдісі","a":["Жарыс","Мадақтау","Жаттығу","Үлгі-өнеге.","Педагогикалық талап"],"at":["Жарыс","Мадақтау","Жаттығу","Үлгі-өнеге.","Педагогикалық талап"],"c":3},{"n":69,"q":"Мінез-құлықты және іс-әрекетті ынталандыру әдісі","qt":"Мінез-құлықты және іс-әрекетті ынталандыру әдісі","a":["Түсіндіру","Дәріс","Жазалау.","Тапсырма","Бақылау"],"at":["Түсіндіру","Дәріс","Жазалау.","Тапсырма","Бақылау"],"c":2},{"n":70,"q":"Адамгершілік мазмұнды нақты фактілер мен оқиғаларды жарқын, эмоционалды баяндау","qt":"Адамгершілік мазмұнды нақты фактілер мен оқиғаларды жарқын, эмоционалды баяндау","a":["Түсіндіру","Әнгіме-кеңес","Этикалық әңгіме.","Талап қою","Жаттығу"],"at":["Түсіндіру","Әнгіме-кеңес","Этикалық әңгіме.","Талап қою","Жаттығу"],"c":2},{"n":71,"q":"Тиянақты ойластырылған сұрақтар жүйесі арқылы тәрбиеленушілерде әртүрлі проблемалар бойынша дұрыс бағалар, көзқарастар қалыптастыру","qt":"Тиянақты ойластырылған сұрақтар жүйесі арқылы тәрбиеленушілерде әртүрлі проблемалар бойынша дұрыс бағалар, көзқарастар қалыптастыру","a":["Түсіндіру","Әңгіме-кеңес.","Мадақтау","Үлгі-өнеге","Дискуссия"],"at":["Түсіндіру","Әңгіме-кеңес.","Мадақтау","Үлгі-өнеге","Дискуссия"],"c":1},{"n":72,"q":"Жазалау – ол","qt":"Жазалау – ол","a":["Сананы қалыптастыру әдісі","Ынталандыру әдісі.","Бақылау әдісі","Іс-әрекетті ұйымдастыру және жүріс-тұрысты қалыптастыру әдісі","Тәрбие ережесі"],"at":["Сананы қалыптастыру әдісі","Ынталандыру әдісі.","Бақылау әдісі","Іс-әрекетті ұйымдастыру және жүріс-тұрысты қалыптастыру әдісі","Тәрбие ережесі"],"c":1},{"n":73,"q":"Оқушылардың тәртібін, мінез-құлқын бағалау және көтермелеу – бұл","qt":"Оқушылардың тәртібін, мінез-құлқын бағалау және көтермелеу – бұл","a":["Мадақтау.","Талап қою","Жазалау","Жарыс","Түсіндіру"],"at":["Мадақтау.","Талап қою","Жазалау","Жарыс","Түсіндіру"],"c":0},{"n":74,"q":"Іс-әрекеттің бір түрін күшейтуге, ал енді бір түрін тежеуге арналған тәрбие әдісі","qt":"Іс-әрекеттің бір түрін күшейтуге, ал енді бір түрін тежеуге арналған тәрбие әдісі","a":["Талап қою.","Жазалау","Мадақтау","Үлгі-өнеге","Бақылау"],"at":["Талап қою.","Жазалау","Мадақтау","Үлгі-өнеге","Бақылау"],"c":0},{"n":75,"q":"Мінез-құлық нормалары мен ережелеріне сәйкес тәрбиеленушінің әртүрлі іс-әрекеттерін ұйымдастыру арқылы тәрбиелеу әдісі","qt":"Мінез-құлық нормалары мен ережелеріне сәйкес тәрбиеленушінің әртүрлі іс-әрекеттерін ұйымдастыру арқылы тәрбиелеу әдісі","a":["Тәрбиелік жағдайлар туғызу","Талап қою","Әңгіме","Үлгі-өнеге","Жаттығу."],"at":["Тәрбиелік жағдайлар туғызу","Талап қою","Әңгіме","Үлгі-өнеге","Жаттығу."],"c":4},{"n":76,"q":"Жарыс әдісі","qt":"Жарыс әдісі","a":["Өз нәтижесін басқалардың нәтижелерімен салыстыра отырып тұлға қасиеттерін қалыптастыру және бекіту.","Жеңімпаз анықталатын ойын","Нәтижені бекіту әдісі","Тәрбиеленушінің басқа тәрбиеленушілерден артықшылығын анықтау","Тиімді әдісті анықтау жолы"],"at":["Өз нәтижесін басқалардың нәтижелерімен салыстыра отырып тұлға қасиеттерін қалыптастыру және бекіту.","Жеңімпаз анықталатын ойын","Нәтижені бекіту әдісі","Тәрбиеленушінің басқа тәрбиеленушілерден артықшылығын анықтау","Тиімді әдісті анықтау жолы"],"c":0},{"n":77,"q":"Баланың жағымсыз мінез-құлқы мен теріс қылықтарын тежеу әдісі","qt":"Баланың жағымсыз мінез-құлқы мен теріс қылықтарын тежеу әдісі","a":["Талап қою","Жазалау.","Мадақтау","Үлгі-өнеге","Бақылау"],"at":["Талап қою","Жазалау.","Мадақтау","Үлгі-өнеге","Бақылау"],"c":1},{"n":78,"q":"Өзінде тұлғалық оң касиеттерді қалыптастыруға бағытталған адамның саналы іс- әрекеті","qt":"Өзінде тұлғалық оң касиеттерді қалыптастыруға бағытталған адамның саналы іс- әрекеті","a":["Тәрбие","Қайта тәрбиелеу","Өзін-өзі тежеу","Барлық жауаптар дұрыс","Өзін-өзі тәрбиелеу."],"at":["Тәрбие","Қайта тәрбиелеу","Өзін-өзі тежеу","Барлық жауаптар дұрыс","Өзін-өзі тәрбиелеу."],"c":4},{"n":79,"q":"Нақты тәрбие процесін ұйымдастыру нұсқасы","qt":"Нақты тәрбие процесін ұйымдастыру нұсқасы","a":["Тәрбие тәсілі","Тәрбие құралы","Тәрбие әдісі","Тәрбие мазмұны","Тәрбие формасы."],"at":["Тәрбие тәсілі","Тәрбие құралы","Тәрбие әдісі","Тәрбие мазмұны","Тәрбие формасы."],"c":4},{"n":80,"q":"Мәні проблеманы ашық түрде бірлесе талқылау болатын, сенімді қалыптастыруға бағытталған тәрбие әдісі","qt":"Мәні проблеманы ашық түрде бірлесе талқылау болатын, сенімді қалыптастыруға бағытталған тәрбие әдісі","a":["Әнгіме","Талап қою","Пікір-талас.","Жаттығу","Жазалау"],"at":["Әнгіме","Талап қою","Пікір-талас.","Жаттығу","Жазалау"],"c":2},{"n":81,"q":"Оқушылар ұжымының перспективтік ұмтылушылықтарын ұйымдастыру","qt":"Оқушылар ұжымының перспективтік ұмтылушылықтарын ұйымдастыру","a":["Ұжымның алдына практикалық мақсат қою.","Тәрбие шараларын өткізу","Ұжым белсенділерімен тәрбие жұмыстарын жүргізу","Ұжымның жеке мүшелерімен тәрбие жұмыстарын жүргізу","Тәрбие мазмұнын анықтау"],"at":["Ұжымның алдына практикалық мақсат қою.","Тәрбие шараларын өткізу","Ұжым белсенділерімен тәрбие жұмыстарын жүргізу","Ұжымның жеке мүшелерімен тәрбие жұмыстарын жүргізу","Тәрбие мазмұнын анықтау"],"c":0},{"n":82,"q":"Параллелді ықпал ету принципінің мәні","qt":"Параллелді ықпал ету принципінің мәні","a":["Мектептің және отбасының ынтымақтастығы","Мектептің, отбасының және жұртшылықтың ынтымақтастығы","Тәрбиеленушінің санасына, жігеріне және жүріс-тұрысына ықпал етуі","Тәрбиешімен тәрбиеленушінің өзара қарым-қатынасы","Тәрбиешінің тәрбиеленушілерге ұжым мүшелері, белсенділері арқылы ықпал етуі."],"at":["Мектептің және отбасының ынтымақтастығы","Мектептің, отбасының және жұртшылықтың ынтымақтастығы","Тәрбиеленушінің санасына, жігеріне және жүріс-тұрысына ықпал етуі","Тәрбиешімен тәрбиеленушінің өзара қарым-қатынасы","Тәрбиешінің тәрбиеленушілерге ұжым мүшелері, белсенділері арқылы ықпал етуі."],"c":4},{"n":83,"q":"Жоғары ұйымдасқан топ ретіндегі ұжымның белгілері","qt":"Жоғары ұйымдасқан топ ретіндегі ұжымның белгілері","a":["Ұжым ішінде жеке топтар болуы","Биресми лидері болуы","Басқа ұжымдармен қарым-қатынасқа түсуі","Ортақ мақсат болуы, біріге іс-әрекет істеуі.","Ұжым мүшелерінің мақсаттарының әртүрлі болуы"],"at":["Ұжым ішінде жеке топтар болуы","Биресми лидері болуы","Басқа ұжымдармен қарым-қатынасқа түсуі","Ортақ мақсат болуы, біріге іс-әрекет істеуі.","Ұжым мүшелерінің мақсаттарының әртүрлі болуы"],"c":3},{"n":84,"q":"А.С.Макаренко бойынша ұжым дамуының кезеңдері","qt":"А.С.Макаренко бойынша ұжым дамуының кезеңдері","a":["2","3.","4","5","6"],"at":["2","3.","4","5","6"],"c":1},{"n":85,"q":"Ұжымды қалыптастырудың басталуы","qt":"Ұжымды қалыптастырудың басталуы","a":["Қоғамдық пікір қалыптастыру","Тәрбие шараларын өткізу","Тәрбие әдістерін таңдау","Тәрбие мазмұнын анықтау","Педагогикалық талап қою."],"at":["Қоғамдық пікір қалыптастыру","Тәрбие шараларын өткізу","Тәрбие әдістерін таңдау","Тәрбие мазмұнын анықтау","Педагогикалық талап қою."],"c":4},{"n":86,"q":"Ұжымдық творчестволық істер әдістемесінің авторы","qt":"Ұжымдық творчестволық істер әдістемесінің авторы","a":["Ю.К.Бабанский","А.С.Макаренко","К.Д.Ушинский","И.П.Иванов.","Т.И.Шамова"],"at":["Ю.К.Бабанский","А.С.Макаренко","К.Д.Ушинский","И.П.Иванов.","Т.И.Шамова"],"c":3},{"n":87,"q":"Н.Е.Щуркова ұсынған тәрбие жұмыстарының бағыттары","qt":"Н.Е.Щуркова ұсынған тәрбие жұмыстарының бағыттары","a":["Тәрбиелеуші іс-әрекет ұйымдастыру, ұжымда тәрбиелеу","Тәрбие мазмұндарымен сәйкес келеді.","Мектеп тәрбиесі, отбасы тәрбиесі","Діни тәрбие","Барлық жауаптар дұрыс"],"at":["Тәрбиелеуші іс-әрекет ұйымдастыру, ұжымда тәрбиелеу","Тәрбие мазмұндарымен сәйкес келеді.","Мектеп тәрбиесі, отбасы тәрбиесі","Діни тәрбие","Барлық жауаптар дұрыс"],"c":1},{"n":88,"q":"Сынып жетекшісінің негізгі қызметі","qt":"Сынып жетекшісінің негізгі қызметі","a":["Оқушыларды және оқушылар ұжымын зерттеу","Пән мұғалімдерінің жұмысын реттеу","Ата-аналармен жұмыс","Оқушыларды тәрбиелеу","Оқыту процесін бақылау."],"at":["Оқушыларды және оқушылар ұжымын зерттеу","Пән мұғалімдерінің жұмысын реттеу","Ата-аналармен жұмыс","Оқушыларды тәрбиелеу","Оқыту процесін бақылау."],"c":4},{"n":89,"q":"Тұлғаның санасын қалыптастыру әдісіне жатпайды","qt":"Тұлғаның санасын қалыптастыру әдісіне жатпайды","a":["Педагогикалық талап қою.","Түсіндіру","Дәріс","Әңгімелесу","Пікірталас"],"at":["Педагогикалық талап қою.","Түсіндіру","Дәріс","Әңгімелесу","Пікірталас"],"c":0},{"n":90,"q":"Мемлекеттің белгілі бір жалпы принциптер негізінде құрылған, бір-бірімен байланысты оқыту-тәрбие мекемелерінің жиынығы","qt":"Мемлекеттің белгілі бір жалпы принциптер негізінде құрылған, бір-бірімен байланысты оқыту-тәрбие мекемелерінің жиынығы","a":["Мектептен тыс мекемелер","Білім беру жүйесі.","Әлеуметтік жүйе","Дидактикалық жүйе","Педагогикалық жүйе"],"at":["Мектептен тыс мекемелер","Білім беру жүйесі.","Әлеуметтік жүйе","Дидактикалық жүйе","Педагогикалық жүйе"],"c":1},{"n":91,"q":"Оқытудың мазмұнын, әдістерін, ұйымдастыру формаларын ғылыми нақтылайтын педагогикалық теория","qt":"Оқытудың мазмұнын, әдістерін, ұйымдастыру формаларын ғылыми нақтылайтын педагогикалық теория","a":["Оқыту технологиясы","Педагогикалық технология","Педагогикалық менеджмент","Тәрбие теориясы","Дидактика."],"at":["Оқыту технологиясы","Педагогикалық технология","Педагогикалық менеджмент","Тәрбие теориясы","Дидактика."],"c":4},{"n":92,"q":"Дидактиканың зерттеу пәні","qt":"Дидактиканың зерттеу пәні","a":["Оқыту процесі","Білім беру мазмұны","Оқыту әдістері","Тәрбие","Сабақ беру (мұғалім іс-әрекеті) және оқудың (оқушы ісәрекеті) байланысы, олардың өзара қимылы."],"at":["Оқыту процесі","Білім беру мазмұны","Оқыту әдістері","Тәрбие","Сабақ беру (мұғалім іс-әрекеті) және оқудың (оқушы ісәрекеті) байланысы, олардың өзара қимылы."],"c":4},{"n":93,"q":"Дидактика категориясы","qt":"Дидактика категориясы","a":["Тәрбие мақсаты","Тұлғаны қалыптастыру","Тұлғаны дамыту","Білім беру мазмұны.","Тәрбие әдістері"],"at":["Тәрбие мақсаты","Тұлғаны қалыптастыру","Тұлғаны дамыту","Білім беру мазмұны.","Тәрбие әдістері"],"c":3},{"n":94,"q":"Оқыту мақсаты - оқушыларда интеллектуалдық іскерліктерді, түсініктерді, көріністерді,білімдерді дайын түрде қалыптастыру","qt":"Оқыту мақсаты - оқушыларда интеллектуалдық іскерліктерді, түсініктерді, көріністерді,білімдерді дайын түрде қалыптастыру","a":["Дамыта оқыту","Дәстүрлі дидактикалық концепция.","Дедоцентрлік концепция","Проблемалық оқыту","Бағдарламалап оқыту"],"at":["Дамыта оқыту","Дәстүрлі дидактикалық концепция.","Дедоцентрлік концепция","Проблемалық оқыту","Бағдарламалап оқыту"],"c":1},{"n":95,"q":"Сабақ беру басымды рөл атқаратын дидактикалық жүйе","qt":"Сабақ беру басымды рөл атқаратын дидактикалық жүйе","a":["Педоцентрлік концепция","Дәстүрлі дидактикалық концепция.","Түсіндірмелі-сипаттай оқыту","Дамыта оқыту","Психологиялық оқыту теориялары"],"at":["Педоцентрлік концепция","Дәстүрлі дидактикалық концепция.","Түсіндірмелі-сипаттай оқыту","Дамыта оқыту","Психологиялық оқыту теориялары"],"c":1},{"n":96,"q":"Оқыту мақсатын іске асыруды, оқушылардың білімдерді қабылдауын, қорытуын және практикада қолдануын қамтамасыз етуге бағытталған мұғалім іс-әрекеті","qt":"Оқыту мақсатын іске асыруды, оқушылардың білімдерді қабылдауын, қорытуын және практикада қолдануын қамтамасыз етуге бағытталған мұғалім іс-әрекеті","a":["Сабақ беру.","Оқу","Білім беру","Тәрбиелеу","Оқыту"],"at":["Сабақ беру.","Оқу","Білім беру","Тәрбиелеу","Оқыту"],"c":0},{"n":97,"q":"Оқыту процесінің бір жағы сабақ беру, ал екінші жағы – бұл","qt":"Оқыту процесінің бір жағы сабақ беру, ал екінші жағы – бұл","a":["Білім беру","Оқыту","Тану","Оқу.","Тәрбие"],"at":["Білім беру","Оқыту","Тану","Оқу.","Тәрбие"],"c":3},{"n":98,"q":"Оқыту процесінің методологиялық негіздері","qt":"Оқыту процесінің методологиялық негіздері","a":["Таным теориясы.","Тарихи материализм","Неотомизм","Бихевиоризм","Экзистенциализм"],"at":["Таным теориясы.","Тарихи материализм","Неотомизм","Бихевиоризм","Экзистенциализм"],"c":0},{"n":99,"q":"Оқыту процесінде іске асырылатын функциялар","qt":"Оқыту процесінде іске асырылатын функциялар","a":["Оқыту мазмұнын, ұйымдастыру формаларын анықтау","Оқушылардың ой-өрісін кеңейту, іскерліктер мен дағдыларды қалыптастыру","Оқушыларға білім беру, оларды тәрбиелеу, дамыту.","Оқыту әдістерін, құралдарын таңдау","Оқыту мақсатын қою, міндеттерін анықтау"],"at":["Оқыту мазмұнын, ұйымдастыру формаларын анықтау","Оқушылардың ой-өрісін кеңейту, іскерліктер мен дағдыларды қалыптастыру","Оқушыларға білім беру, оларды тәрбиелеу, дамыту.","Оқыту әдістерін, құралдарын таңдау","Оқыту мақсатын қою, міндеттерін анықтау"],"c":2},{"n":100,"q":"Оқыту процесінің қозғаушы күштері","qt":"Оқыту процесінің қозғаушы күштері","a":["Оқу тапсырмалары мен оқушылардың білім деңгейі арасындағы қарама-қайшылықтар.","Мұғалімнің жігері","Білімдерді, іскерліктерді, дағдыларды игеру қажеттілігін оқушылардың түсінуі","Дидактикалық зерттеулер","Ғылым мен практиканың байланысы"],"at":["Оқу тапсырмалары мен оқушылардың білім деңгейі арасындағы қарама-қайшылықтар.","Мұғалімнің жігері","Білімдерді, іскерліктерді, дағдыларды игеру қажеттілігін оқушылардың түсінуі","Дидактикалық зерттеулер","Ғылым мен практиканың байланысы"],"c":0},{"n":101,"q":"Қандай оқыту принципі сезім органдарын оқыту материалдарын қабылдауға және өңдеуге мақсатты қатыстыруды талап етеді:","qt":"Қандай оқыту принципі сезім органдарын оқыту материалдарын қабылдауға және өңдеуге мақсатты қатыстыруды талап етеді:","a":["Ғылымилық","Саналылық және белсенділік","Шамаға лайықтық","Көрнекілік.","Жүйелілік және бірізділік"],"at":["Ғылымилық","Саналылық және белсенділік","Шамаға лайықтық","Көрнекілік.","Жүйелілік және бірізділік"],"c":3},{"n":102,"q":"Жүйелілік және бірізділік принципі:","qt":"Жүйелілік және бірізділік принципі:","a":["Оқушылардың жас ерекшеліктерін ескеру","Оқыту процесінде оқушыларды білімді практикада қолдануға ынталандыру","Оқыту процесін және оның мазмұнын бір тәртіппен құрастыруды талап етеді.","Көрнекіліктерді қолдануды талап ету","Оқушының мүмкіндіктерін ескеру"],"at":["Оқушылардың жас ерекшеліктерін ескеру","Оқыту процесінде оқушыларды білімді практикада қолдануға ынталандыру","Оқыту процесін және оның мазмұнын бір тәртіппен құрастыруды талап етеді.","Көрнекіліктерді қолдануды талап ету","Оқушының мүмкіндіктерін ескеру"],"c":2},{"n":103,"q":"Оқушылардың қызығушылықтары мен бейімділіктерін қанағаттандыруға бағытталған және жоғары сынып оқушыларының білім алуларын дифференциациялау мен жекелендіруге арналған оқыту жүйесі – бұл:","qt":"Оқушылардың қызығушылықтары мен бейімділіктерін қанағаттандыруға бағытталған және жоғары сынып оқушыларының білім алуларын дифференциациялау мен жекелендіруге арналған оқыту жүйесі – бұл:","a":["Кәсіби оқыту","Бағдарламалық оқыту","Бейіндік оқыту.","Көптілдік білім беру","Проблемалық оқыту"],"at":["Кәсіби оқыту","Бағдарламалық оқыту","Бейіндік оқыту.","Көптілдік білім беру","Проблемалық оқыту"],"c":2},{"n":104,"q":"Білімнің есте жақсы сақталуын, олардың оқушы санасының бір бөлігі, жүріс-тұрысының негізі болуын талап ететін принцип:","qt":"Білімнің есте жақсы сақталуын, олардың оқушы санасының бір бөлігі, жүріс-тұрысының негізі болуын талап ететін принцип:","a":["Жүйелілік және бірізділік","Ғылымилық","Саналылық және белсенділік","Беріктік.","Оқыту мен практиканың байланысы"],"at":["Жүйелілік және бірізділік","Ғылымилық","Саналылық және белсенділік","Беріктік.","Оқыту мен практиканың байланысы"],"c":3},{"n":105,"q":"Оқытудың қандай принципі оқушылардың даму ерекшеліктерін, оқу мүмкіндіктерін ескеруді талап етеді:","qt":"Оқытудың қандай принципі оқушылардың даму ерекшеліктерін, оқу мүмкіндіктерін ескеруді талап етеді:","a":["Көрнекілік","Ғылымилық","Беріктік","Саналылық және белсенділік","Шамаға лайықтық."],"at":["Көрнекілік","Ғылымилық","Беріктік","Саналылық және белсенділік","Шамаға лайықтық."],"c":4},{"n":106,"q":"Қабылдау, пайымдау, қорыту, бекіту, практикада қолдану:","qt":"Қабылдау, пайымдау, қорыту, бекіту, практикада қолдану:","a":["Оқыту процесінің компоненттері","Білімді игеру процесінің кезеңдері.","Іс-әрекет компоненттері","Педагогикалық процесс кезеңдері","Сабақ элементтері"],"at":["Оқыту процесінің компоненттері","Білімді игеру процесінің кезеңдері.","Іс-әрекет компоненттері","Педагогикалық процесс кезеңдері","Сабақ элементтері"],"c":1},{"n":107,"q":"Білім беру мазмұнын анықтау қандай сұраққа жауап береді?","qt":"Білім беру мазмұнын анықтау қандай сұраққа жауап береді?","a":["Кімді оқыту","Қалай оқыту","Неге оқыту","Қашан оқыту","Нені оқыту."],"at":["Кімді оқыту","Қалай оқыту","Неге оқыту","Қашан оқыту","Нені оқыту."],"c":4},{"n":108,"q":"Оқыту процесі барысында оқушылар игеретін ғылыми білімдер, прак-тикалық іскерліктер мен дағдылар, іс-әрекет және ойлау әдістері жүйесі:","qt":"Оқыту процесі барысында оқушылар игеретін ғылыми білімдер, прак-тикалық іскерліктер мен дағдылар, іс-әрекет және ойлау әдістері жүйесі:","a":["Тәрбие","Білім беру мазмұны.","Оқыту","Оқыту тәсілдері","Білімі"],"at":["Тәрбие","Білім беру мазмұны.","Оқыту","Оқыту тәсілдері","Білімі"],"c":1},{"n":109,"q":"Білім беру мазмұнын анықтауға әсер ететін фактор:","qt":"Білім беру мазмұнын анықтауға әсер ететін фактор:","a":["Оқу құралдарымен жабдықтауы","Мектептін мүмкіндіктері","Қоғамның экономикалық дамуы","Ата-ана қажеттіліктері","Қоғам қажеттіліктері., ғылымның даму деңгейі."],"at":["Оқу құралдарымен жабдықтауы","Мектептін мүмкіндіктері","Қоғамның экономикалық дамуы","Ата-ана қажеттіліктері","Қоғам қажеттіліктері., ғылымның даму деңгейі."],"c":4},{"n":110,"q":"Білім беру мазмұнын анықтаудың дидактикалық материализм теориясы бойынша білім беру мақсаты:","qt":"Білім беру мазмұнын анықтаудың дидактикалық материализм теориясы бойынша білім беру мақсаты:","a":["Оқушылардың ойлауын дамыту","Тұлғаны дамыту","Іс-әрекет әдістерін қалыптастыру","Оқушыларға әртүрлі ғылымдардан неғұрлым көп білім беру.","Оқушылардың қиялын дамыту"],"at":["Оқушылардың ойлауын дамыту","Тұлғаны дамыту","Іс-әрекет әдістерін қалыптастыру","Оқушыларға әртүрлі ғылымдардан неғұрлым көп білім беру.","Оқушылардың қиялын дамыту"],"c":3},{"n":111,"q":"Оқыту пәндерінің тізімін, сағат санын көрсетіп оқу жылдарына бөлетін, аптасына әрбір пәнге тиісті сағат санын анықтайтын құжат – ол:","qt":"Оқыту пәндерінің тізімін, сағат санын көрсетіп оқу жылдарына бөлетін, аптасына әрбір пәнге тиісті сағат санын анықтайтын құжат – ол:","a":["Оқыту бағдарламасы","Оқыту жоспары.","Сабақ жоспары","Календарлық жоспар","Тақырыптық жоспар"],"at":["Оқыту бағдарламасы","Оқыту жоспары.","Сабақ жоспары","Календарлық жоспар","Тақырыптық жоспар"],"c":1},{"n":112,"q":"Оқыту пәнінің мазмұнын ашатын, тақырыптардың кезектестігін, оларды игеруге бөлінген уақыттарды және оқыту пәнінің мақсаты мен міндеттерін анықтайтын құжат:","qt":"Оқыту пәнінің мазмұнын ашатын, тақырыптардың кезектестігін, оларды игеруге бөлінген уақыттарды және оқыту пәнінің мақсаты мен міндеттерін анықтайтын құжат:","a":["Мемлекеттік стандарт","Оқыту жоспары","Оқулық","Оқу құралы","Оқыту бағдарламасы."],"at":["Мемлекеттік стандарт","Оқыту жоспары","Оқулық","Оқу құралы","Оқыту бағдарламасы."],"c":4},{"n":113,"q":"Белгілі бір тәртіппен және режиммен жүретін мұғалім мен оқушылардың біріккен іс-әрекеттерінің сырт көрінісі:","qt":"Белгілі бір тәртіппен және режиммен жүретін мұғалім мен оқушылардың біріккен іс-әрекеттерінің сырт көрінісі:","a":["Оқытуды ұйымдастыру формасы.","Оқыту мазмұны","Оқыту процесі","Тәрбие процесі","Оқыту принципі"],"at":["Оқытуды ұйымдастыру формасы.","Оқыту мазмұны","Оқыту процесі","Тәрбие процесі","Оқыту принципі"],"c":0},{"n":114,"q":"Сыныптық-сабақтық жүйенің теориялық негізін жасаған:","qt":"Сыныптық-сабақтық жүйенің теориялық негізін жасаған:","a":["К.Д.Ушинский","Я.А.Коменский.","Дж. Локк","И.Ф.Гербарт","А.Дистервег"],"at":["К.Д.Ушинский","Я.А.Коменский.","Дж. Локк","И.Ф.Гербарт","А.Дистервег"],"c":1},{"n":115,"q":"Қәзіргі заманғы мектептегі оқытуды ұйымдастырудың негізгі формасы:","qt":"Қәзіргі заманғы мектептегі оқытуды ұйымдастырудың негізгі формасы:","a":["Үйірмелер","Экскурсия","Консультация","Үйдегі оқу жұмысы","Сабақ."],"at":["Үйірмелер","Экскурсия","Консультация","Үйдегі оқу жұмысы","Сабақ."],"c":4},{"n":116,"q":"Сабақта оқушылардың оқу жұмыстарын ұйымдастыру формалары:","qt":"Сабақта оқушылардың оқу жұмыстарын ұйымдастыру формалары:","a":["Проблемалық оқыту, бағдарламалық оқыту, түсіндірмелі-иллюстративтік оқыту","Дербес, топтық және жаппай оқыту","Дидактикалық ойындар, конференция-сабақ","Дербес, топтық және фронтальді.","Жаттығу"],"at":["Проблемалық оқыту, бағдарламалық оқыту, түсіндірмелі-иллюстративтік оқыту","Дербес, топтық және жаппай оқыту","Дидактикалық ойындар, конференция-сабақ","Дербес, топтық және фронтальді.","Жаттығу"],"c":3},{"n":117,"q":"Сабақтың негізгі белгілері:","qt":"Сабақтың негізгі белгілері:","a":["Арнайы бөлмеде өтуі, оқу құралдары болуы","Оқушылардың тұрақты құрамы, бір пәнге арналуы, арнайы кесте бойынша жүруі.","Сабақтың 45 минут жүруі","Мұғалімнің басшылығы, оқудың практикамен байланысы","Білім беру, тәрбиелеу, дамыту міндеттерінің шешілуі"],"at":["Арнайы бөлмеде өтуі, оқу құралдары болуы","Оқушылардың тұрақты құрамы, бір пәнге арналуы, арнайы кесте бойынша жүруі.","Сабақтың 45 минут жүруі","Мұғалімнің басшылығы, оқудың практикамен байланысы","Білім беру, тәрбиелеу, дамыту міндеттерінің шешілуі"],"c":1},{"n":118,"q":"Бір-бірімен байланысты, бір-бірімен шартталған сабақ элементтерінің жиынтығы:","qt":"Бір-бірімен байланысты, бір-бірімен шартталған сабақ элементтерінің жиынтығы:","a":["Сабақ құрылымы.","Оқыту тәсілдері","Оқыту әдістері","Сабақта қолданылатын оқыту құралдары","Дидактикалық міндеттер"],"at":["Сабақ құрылымы.","Оқыту тәсілдері","Оқыту әдістері","Сабақта қолданылатын оқыту құралдары","Дидактикалық міндеттер"],"c":0},{"n":119,"q":"Сабақ түрін анықтаудың кең тараған жолы:","qt":"Сабақ түрін анықтаудың кең тараған жолы:","a":["Оқыту мақсатына жетуге кеткен уақытқа байланысты","Мұғалім іс-әрекетінің сипаты","Оқушы іс-әрекетінің сипаты","Оқушылардың оқу жұмыстарын ұйымдастыру сипатына байланысты","Дидактикалық мақсатына байланысты."],"at":["Оқыту мақсатына жетуге кеткен уақытқа байланысты","Мұғалім іс-әрекетінің сипаты","Оқушы іс-әрекетінің сипаты","Оқушылардың оқу жұмыстарын ұйымдастыру сипатына байланысты","Дидактикалық мақсатына байланысты."],"c":4},{"n":120,"q":"Педагогикалық процестің басты ерекшелігі:","qt":"Педагогикалық процестің басты ерекшелігі:","a":["Бір деңгейлік әлеуметтік жүйе","Көп деңгейлік әлеуметтік жүйе","Үздіксіз","Дискретті","Тұтастығы."],"at":["Бір деңгейлік әлеуметтік жүйе","Көп деңгейлік әлеуметтік жүйе","Үздіксіз","Дискретті","Тұтастығы."],"c":4},{"n":121,"q":"Сабақта оқушылардың бірдей тапсырмаларды жеке-жеке орындаулары - оқушылардың оқу жұмысын ұйымдастырудың:","qt":"Сабақта оқушылардың бірдей тапсырмаларды жеке-жеке орындаулары - оқушылардың оқу жұмысын ұйымдастырудың:","a":["Фронтальді формасы","Жеке формасы.","Топтық формасы","Бригадалық формасы","Ұжымдық формасы"],"at":["Фронтальді формасы","Жеке формасы.","Топтық формасы","Бригадалық формасы","Ұжымдық формасы"],"c":1},{"n":122,"q":"Білім беру міндеттерін шешуге бағытталған мұғалім мен оқушылардың біріккен іс-әрекеттері:","qt":"Білім беру міндеттерін шешуге бағытталған мұғалім мен оқушылардың біріккен іс-әрекеттері:","a":["Оқыту құралы","Оқыту тәсілі","Оқыту түрі","Оқыту әдісі.","Оқытуды ұйымдастыру формасы"],"at":["Оқыту құралы","Оқыту тәсілі","Оқыту түрі","Оқыту әдісі.","Оқытуды ұйымдастыру формасы"],"c":3},{"n":123,"q":"Жаттығу, лабораториялық жұмыс, практикалық жұмыс:","qt":"Жаттығу, лабораториялық жұмыс, практикалық жұмыс:","a":["Ауызша әдістер","Көрнекілік әдістер","Зерттеу әдістері","Практикалық әдістер.","Кітаппен жұмыс"],"at":["Ауызша әдістер","Көрнекілік әдістер","Зерттеу әдістері","Практикалық әдістер.","Кітаппен жұмыс"],"c":3},{"n":124,"q":"Ауызша, көрнекілік және практикалық әдістері қандай белгіге байланысты жіктелген:","qt":"Ауызша, көрнекілік және практикалық әдістері қандай белгіге байланысты жіктелген:","a":["Білім түпнұсқасы.","Танымдық іс-әрекет","Ынтымақтастық формасы","Дидактикалық мақсатқа байланысты","Оқушы іс-әрекетіне байланысты"],"at":["Білім түпнұсқасы.","Танымдық іс-әрекет","Ынтымақтастық формасы","Дидактикалық мақсатқа байланысты","Оқушы іс-әрекетіне байланысты"],"c":0},{"n":125,"q":"Түсіндірмелі-иллюстративтік, репродуктивтік, проблемалық мазмұндау, ізденіс түрлері,зерттеушілік әдістер деп жіктеудің негізгі белгісі:","qt":"Түсіндірмелі-иллюстративтік, репродуктивтік, проблемалық мазмұндау, ізденіс түрлері,зерттеушілік әдістер деп жіктеудің негізгі белгісі:","a":["Оқудағы ынтымақтастық","Дидактикалық міндет","Танымдық іс-әрекет түрі.","Білім түпнұсқасы","Бинарлық жіктеу"],"at":["Оқудағы ынтымақтастық","Дидактикалық міндет","Танымдық іс-әрекет түрі.","Білім түпнұсқасы","Бинарлық жіктеу"],"c":2},{"n":126,"q":"Мұғалімнің проблеманы қоюы және өзінің оны шешудің жолдарын көрсетуі:","qt":"Мұғалімнің проблеманы қоюы және өзінің оны шешудің жолдарын көрсетуі:","a":["Репродуктивтік","Зерттеушілік әдістері","Проблемалық мазмұндау.","Түсіндірмелі-иллюстративтік","Ізденіс түрлері"],"at":["Репродуктивтік","Зерттеушілік әдістері","Проблемалық мазмұндау.","Түсіндірмелі-иллюстративтік","Ізденіс түрлері"],"c":2},{"n":127,"q":"Игеру мақсатымен ақыл-ой немесе практикалық қимылдарды бірнеше рет қайталау:","qt":"Игеру мақсатымен ақыл-ой немесе практикалық қимылдарды бірнеше рет қайталау:","a":["Кітаппен жұмыс","Түсіндіру","Жаттығу.","Бақылау","Лекция"],"at":["Кітаппен жұмыс","Түсіндіру","Жаттығу.","Бақылау","Лекция"],"c":2},{"n":128,"q":"Оқу-танымдық іс-әрекетті ынталандыру әдісі:","qt":"Оқу-танымдық іс-әрекетті ынталандыру әдісі:","a":["Зерттеу әдісі","Демонстрация","Түсіндіру","Танымдық ойындар.","Иллюстрация"],"at":["Зерттеу әдісі","Демонстрация","Түсіндіру","Танымдық ойындар.","Иллюстрация"],"c":3},{"n":129,"q":"Жоғары сыныптарда қолданылатын күрделі, көлемді оқу материалын монологтік баяндау:","qt":"Жоғары сыныптарда қолданылатын күрделі, көлемді оқу материалын монологтік баяндау:","a":["Түсіндіру","Әңгіме","Әңгіме-кеңес","Дәріс.","Оқу дискуссиясы"],"at":["Түсіндіру","Әңгіме","Әңгіме-кеңес","Дәріс.","Оқу дискуссиясы"],"c":3},{"n":130,"q":"Рецензия жазу:","qt":"Рецензия жазу:","a":["Оқыған әдебиеттегі негізгі ойларды жазу","Оқығаннан дәлме-дәл үзінді","Оқығанның қысқаша мазмұнын жазу","Оқығанға өз ойын білдіріп қысқа пікір жазу.","Конспектілеу"],"at":["Оқыған әдебиеттегі негізгі ойларды жазу","Оқығаннан дәлме-дәл үзінді","Оқығанның қысқаша мазмұнын жазу","Оқығанға өз ойын білдіріп қысқа пікір жазу.","Конспектілеу"],"c":3},{"n":131,"q":"Оқу материалын ойластырылған сұрақтар жүйесі арқылы игертуге бағытталған оқытудың диалогтік әдісі:","qt":"Оқу материалын ойластырылған сұрақтар жүйесі арқылы игертуге бағытталған оқытудың диалогтік әдісі:","a":["Практикалық жұмыс","Дидактикалық ойын","Әнгіме-кеңес.","Жаттығу","Түсіндіру"],"at":["Практикалық жұмыс","Дидактикалық ойын","Әнгіме-кеңес.","Жаттығу","Түсіндіру"],"c":2},{"n":132,"q":"Дидактика:","qt":"Дидактика:","a":["Тұлға қалыптасуының заңдылықтары туралы ғылым","Өсіп келе жатқан ұрпақты тәрбиелеу және білім беру туралы педагогиканың бөлімі","Тұлға дамуының заңдылықтарын зерттейтін ғылым","Білім беру теориясын жасайтын жалпы педагогика бөлімі.","Тәрбиелей оқытуды зерттейтін ғылым"],"at":["Тұлға қалыптасуының заңдылықтары туралы ғылым","Өсіп келе жатқан ұрпақты тәрбиелеу және білім беру туралы педагогиканың бөлімі","Тұлға дамуының заңдылықтарын зерттейтін ғылым","Білім беру теориясын жасайтын жалпы педагогика бөлімі.","Тәрбиелей оқытуды зерттейтін ғылым"],"c":3},{"n":133,"q":"Сабақ, семинар:","qt":"Сабақ, семинар:","a":["Ұйымдастыру формалары.","Педагогикалық жүйе","Оқыту әдістері","Оқыту құралдары","Дидактиаклық жүйе"],"at":["Ұйымдастыру формалары.","Педагогикалық жүйе","Оқыту әдістері","Оқыту құралдары","Дидактиаклық жүйе"],"c":0},{"n":134,"q":"Ұйымдастыру кезеңі, өткен бөлімдер бойынша тапсырмалар жүйесін орындау, қортынды жасау:","qt":"Ұйымдастыру кезеңі, өткен бөлімдер бойынша тапсырмалар жүйесін орындау, қортынды жасау:","a":["Білімді және іскерлікті бекіту сабағы","Жаңа білім қалыптастыру сабағы","Аралас сабақ","Жаңа іскерлікті қалыптастыру сабағы","Жүйелеу және қорыту."],"at":["Білімді және іскерлікті бекіту сабағы","Жаңа білім қалыптастыру сабағы","Аралас сабақ","Жаңа іскерлікті қалыптастыру сабағы","Жүйелеу және қорыту."],"c":4},{"n":135,"q":"Оқыту әдісі:","qt":"Оқыту әдісі:","a":["Оқушыларда іскерлік және дағды қалыптастыру үшін мұғалім қолданатын тәсілдер жиынтығы","Білім және дағды қалыптастыру мақсатымен нақты қимылдарды көп рет қайталау","Оқушыларға білім, іскерлік, дағдыны игерту, олардың танымдық қабілеттерін және тұлғалық қасиеттерін дамытуға бағытталған педагог және оқушылардың өзара байланысқан іс-әрекеттері.","Оқушылардың білім, іскерлік, дағдыны игеру, олардың дүниетанымын қалыптастыру және қабылеттерін дамыту жолдары","Оқушылардың танымдық іс-әрекетіне басшылық жасау амалдары"],"at":["Оқушыларда іскерлік және дағды қалыптастыру үшін мұғалім қолданатын тәсілдер жиынтығы","Білім және дағды қалыптастыру мақсатымен нақты қимылдарды көп рет қайталау","Оқушыларға білім, іскерлік, дағдыны игерту, олардың танымдық қабілеттерін және тұлғалық қасиеттерін дамытуға бағытталған педагог және оқушылардың өзара байланысқан іс-әрекеттері.","Оқушылардың білім, іскерлік, дағдыны игеру, олардың дүниетанымын қалыптастыру және қабылеттерін дамыту жолдары","Оқушылардың танымдық іс-әрекетіне басшылық жасау амалдары"],"c":2},{"n":136,"q":"Түсіндіру:","qt":"Түсіндіру:","a":["Оқушыларды жаңа білімді игеруге ынталандыру","Теориялық мәнін ашу, фактілерді, құбылыстарды бірізді, дәлелді баяндау.","Оқыту материалын мұғалімнің мәнерлі, әсерлі баяндауы","Ғылыми фактілерді баяндау","Оқу материалын индуктивті баяндау әдісі"],"at":["Оқушыларды жаңа білімді игеруге ынталандыру","Теориялық мәнін ашу, фактілерді, құбылыстарды бірізді, дәлелді баяндау.","Оқыту материалын мұғалімнің мәнерлі, әсерлі баяндауы","Ғылыми фактілерді баяндау","Оқу материалын индуктивті баяндау әдісі"],"c":1},{"n":137,"q":"Мұғалімнің іс-әрекеті - сабақ беру басымды роль атқаратын дидактикалық жүйе:","qt":"Мұғалімнің іс-әрекеті - сабақ беру басымды роль атқаратын дидактикалық жүйе:","a":["Дәстүрлі.","Педоцентрлік","Қазіргі заманғы","Авторитарлық","Демократиялық"],"at":["Дәстүрлі.","Педоцентрлік","Қазіргі заманғы","Авторитарлық","Демократиялық"],"c":0},{"n":138,"q":"Ақпараттық технология:","qt":"Ақпараттық технология:","a":["Нақтықұралдарды, әдістер мен тәсілдерді пайдалану","Нақты мағұлматтар жиынтығы","Кез-келген мәліметтер жиынтығы","Адам іс-әрекеті арқылы ауызша , жазбашан емесе басқа түрлі тәсілдер мен жеткізілетін қажетті мағұлматтар жиынтығы.","Оқу-тәрбие процесін педагогтың мүмкіндігіне сәйкестендіру"],"at":["Нақтықұралдарды, әдістер мен тәсілдерді пайдалану","Нақты мағұлматтар жиынтығы","Кез-келген мәліметтер жиынтығы","Адам іс-әрекеті арқылы ауызша , жазбашан емесе басқа түрлі тәсілдер мен жеткізілетін қажетті мағұлматтар жиынтығы.","Оқу-тәрбие процесін педагогтың мүмкіндігіне сәйкестендіру"],"c":3},{"n":139,"q":"Нәтижесінде білім, іскерлік, дағды, іс-әрекет және жүріс-тұрыс (мінез-құлық) тәжірибесі, тұлға қасиеттері қалыптасатын педагог пен оқушылар-дың белсенді, мақсатты бағытталған өзара қимылдау процесі:","qt":"Нәтижесінде білім, іскерлік, дағды, іс-әрекет және жүріс-тұрыс (мінез-құлық) тәжірибесі, тұлға қасиеттері қалыптасатын педагог пен оқушылар-дың белсенді, мақсатты бағытталған өзара қимылдау процесі:","a":["Тәрбие","Білім беру","Тану","Оқыту.","Сабақ беру"],"at":["Тәрбие","Білім беру","Тану","Оқыту.","Сабақ беру"],"c":3},{"n":140,"q":"Даму:","qt":"Даму:","a":["Әрқилы факторлардың ықпалымен жүзеге асатын адам ағзасындағы сандық және сапалық өзгерістер.","Ескінің жойылуы және жаңаның пайда болу процесі","Адамның әлеуметтік тіршілік иесі ретінде қалыптасу процесі","Адам ағзасындағы сандық және сапалық өзгерістер процесі","Қоғамдық – саяси көзқарастары мен сенімдерінің кеңею процесі"],"at":["Әрқилы факторлардың ықпалымен жүзеге асатын адам ағзасындағы сандық және сапалық өзгерістер.","Ескінің жойылуы және жаңаның пайда болу процесі","Адамның әлеуметтік тіршілік иесі ретінде қалыптасу процесі","Адам ағзасындағы сандық және сапалық өзгерістер процесі","Қоғамдық – саяси көзқарастары мен сенімдерінің кеңею процесі"],"c":0},{"n":141,"q":"Ғылыми фактілерді, түсініктерді, заңдарды, заңдылықтарды түсінуі, қайтадан айту:","qt":"Ғылыми фактілерді, түсініктерді, заңдарды, заңдылықтарды түсінуі, қайтадан айту:","a":["Іскерлік","Білім.","Дағды","Тәжірбие","Білім беру. есте сақтауы және"],"at":["Іскерлік","Білім.","Дағды","Тәжірбие","Білім беру. есте сақтауы және"],"c":1},{"n":142,"q":"Игерілген білімдер негізінде практикалық және теориялық іс-әрекетті орындауға дайындығы:","qt":"Игерілген білімдер негізінде практикалық және теориялық іс-әрекетті орындауға дайындығы:","a":["Білім","Дағды","Тәжірбие","Білім беру","Іскерлік."],"at":["Білім","Дағды","Тәжірбие","Білім беру","Іскерлік."],"c":4},{"n":143,"q":"Бағдарламалап оқыту мақсаты:","qt":"Бағдарламалап оқыту мақсаты:","a":["Оқушылардың оқу жетістіктерін анықтау","Тәрбие мақсаттарын шешу","Автоматтандырылған қарама-қарсы байланыстарды қамтамасыз ету","Оқушылардың оқу мүмкіндіктері туралы ақпарат алу","Оқыту процесін басқаруды жетілдіру."],"at":["Оқушылардың оқу жетістіктерін анықтау","Тәрбие мақсаттарын шешу","Автоматтандырылған қарама-қарсы байланыстарды қамтамасыз ету","Оқушылардың оқу мүмкіндіктері туралы ақпарат алу","Оқыту процесін басқаруды жетілдіру."],"c":4},{"n":144,"q":"Оқушылардың өзіндік оқу жұмыстары:","qt":"Оқушылардың өзіндік оқу жұмыстары:","a":["Педагогтің көмегінсіз орындалатын оқушы іс-әрекеті","Педагог басшылығымен, бірақ тікелей қатысуынсыз орындалатын оқушы іс-әрекеті","Бақылау жұмысымен сәйкес","Сабақтан тыс танымдық іс-әрекет","Оқыту процесіндегі педагогтің тапсырмасымен және оның басшылығы-мен орындалатын оқушы іс-әрекеті."],"at":["Педагогтің көмегінсіз орындалатын оқушы іс-әрекеті","Педагог басшылығымен, бірақ тікелей қатысуынсыз орындалатын оқушы іс-әрекеті","Бақылау жұмысымен сәйкес","Сабақтан тыс танымдық іс-әрекет","Оқыту процесіндегі педагогтің тапсырмасымен және оның басшылығы-мен орындалатын оқушы іс-әрекеті."],"c":4},{"n":145,"q":"Оқыту процесінің звеноларында таным процесінің логикасы:","qt":"Оқыту процесінің звеноларында таным процесінің логикасы:","a":["Нақты ағарту-түйсік, қабылдау, абстракт ойлау-ұғыну, мәнін түсіну; практика – бекітіу, іскерлікті,дағдыны праткикалық қолдану.","Оқушылардың жетістіктерін талдау, білімін, іскерлігін және дағдысын тексеру, бағалау","Оқушыларға білім беру, іскерлік пен дағдыны қалыптастыру","Алынған мәліметтерді бағалау","Жинақталған статистикалық деректерді талдау"],"at":["Нақты ағарту-түйсік, қабылдау, абстракт ойлау-ұғыну, мәнін түсіну; практика – бекітіу, іскерлікті,дағдыны праткикалық қолдану.","Оқушылардың жетістіктерін талдау, білімін, іскерлігін және дағдысын тексеру, бағалау","Оқушыларға білім беру, іскерлік пен дағдыны қалыптастыру","Алынған мәліметтерді бағалау","Жинақталған статистикалық деректерді талдау"],"c":0},{"n":146,"q":"Oқытудың екі жақтылық сипаты:","qt":"Oқытудың екі жақтылық сипаты:","a":["Оқушы мен сыныптың біріге қимылдауы","Отбасы мен мектептің ынтымақтастығы","Сабақ беру мен оқытудың бірлігі.","Өзіндік білім алу мен оқытудың бірлігі","Білім беру мен тәрбиенің бірлігі"],"at":["Оқушы мен сыныптың біріге қимылдауы","Отбасы мен мектептің ынтымақтастығы","Сабақ беру мен оқытудың бірлігі.","Өзіндік білім алу мен оқытудың бірлігі","Білім беру мен тәрбиенің бірлігі"],"c":2},{"n":147,"q":"«Ұлы дидактика» еңбегінің авторы:","qt":"«Ұлы дидактика» еңбегінің авторы:","a":["К.Д.Ушинский","А.С.Макаренко","Л.Н.Толстой","К.Гельвеции","Я.А.Коменский."],"at":["К.Д.Ушинский","А.С.Макаренко","Л.Н.Толстой","К.Гельвеции","Я.А.Коменский."],"c":4},{"n":148,"q":"Дидактикалық принципке жатпайды:","qt":"Дидактикалық принципке жатпайды:","a":["Теорияның өмірмен, практикамен байланысы","Жүйелілік және бірізділік","Ғылымилық","Белсенділік және сапалылық","Үздіксіздік."],"at":["Теорияның өмірмен, практикамен байланысы","Жүйелілік және бірізділік","Ғылымилық","Белсенділік және сапалылық","Үздіксіздік."],"c":4},{"n":149,"q":"Білім көзі ауызша немесе баспа сөзі болатын оқыту әдістері:","qt":"Білім көзі ауызша немесе баспа сөзі болатын оқыту әдістері:","a":["Көрнекілік әдістер","Иллюстрация","Практикалық әдістер","Демонстрация","Ауызша әдістер."],"at":["Көрнекілік әдістер","Иллюстрация","Практикалық әдістер","Демонстрация","Ауызша әдістер."],"c":4},{"n":150,"q":"Cабақ құрылымы тәуелді:","qt":"Cабақ құрылымы тәуелді:","a":["Оқыту әдістерінен","Оқыту құралдарынан","Дидактикалық принциптерден","Білім беру мазмұнынан","Сабақ түрінен."],"at":["Оқыту әдістерінен","Оқыту құралдарынан","Дидактикалық принциптерден","Білім беру мазмұнынан","Сабақ түрінен."],"c":4},{"n":151,"q":"Оқушылар біліміндегі олқылықтарды анықтау, оқыту процесіне түзету енгізу, әрі қарай оқытуды жоспарлау,үлгермеушілікті жоюға бағытталған ұсыныстар:","qt":"Оқушылар біліміндегі олқылықтарды анықтау, оқыту процесіне түзету енгізу, әрі қарай оқытуды жоспарлау,үлгермеушілікті жоюға бағытталған ұсыныстар:","a":["Оқытудағы диагностика.","Білімді бекіту жетілдіру міндеттері","Іскерлік және дағдыларды қалыптастыру міндеттері","Білімді қорыту міндеттері","Білімді жүйелеу"],"at":["Оқытудағы диагностика.","Білімді бекіту жетілдіру міндеттері","Іскерлік және дағдыларды қалыптастыру міндеттері","Білімді қорыту міндеттері","Білімді жүйелеу"],"c":0},{"n":152,"q":"Бағдарламалап оқыту мақсаты:","qt":"Бағдарламалап оқыту мақсаты:","a":["Оқытуды басқару, оқушылардың өзіндік жұмыс істеу деңгейін арттыру, оқытуды жекелендіру.","Қатаң бақылау","Тәрбиелік міндеттерді шешу","Автоматтандырылған қарама-қарсы байланыстары бар жаттығулар","Оқушылардың оқу мүмкіндіктері туралы ақпарат алу"],"at":["Оқытуды басқару, оқушылардың өзіндік жұмыс істеу деңгейін арттыру, оқытуды жекелендіру.","Қатаң бақылау","Тәрбиелік міндеттерді шешу","Автоматтандырылған қарама-қарсы байланыстары бар жаттығулар","Оқушылардың оқу мүмкіндіктері туралы ақпарат алу"],"c":0},{"n":153,"q":"Проблемалық оқыту мәні:","qt":"Проблемалық оқыту мәні:","a":["Оқушылардың танымдық іс-әрекеттерін басқару","Оқушылардың өзіндік ізденіс іс-әрекеттерін ұйымдастыру.","Оқушылар алдына проблемалар қою","Оқушылардың танымдық мүмкіншіліктерін зерттеу","Оқытуда қарама-қарсы байланыстарды қамтамасыз ету"],"at":["Оқушылардың танымдық іс-әрекеттерін басқару","Оқушылардың өзіндік ізденіс іс-әрекеттерін ұйымдастыру.","Оқушылар алдына проблемалар қою","Оқушылардың танымдық мүмкіншіліктерін зерттеу","Оқытуда қарама-қарсы байланыстарды қамтамасыз ету"],"c":1},{"n":154,"q":"Ағымдық бақылау, аралық бақылау, қорытынды бақылау:","qt":"Ағымдық бақылау, аралық бақылау, қорытынды бақылау:","a":["Бақылау түрлері.","Бақылау формалары","Бақылау міндеттері","Бақылау әдістері","Бақылау құралдары"],"at":["Бақылау түрлері.","Бақылау формалары","Бақылау міндеттері","Бақылау әдістері","Бақылау құралдары"],"c":0},{"n":155,"q":"Бақылау формалары:","qt":"Бақылау формалары:","a":["Практикалық жұмыстар, машиналы бақылау","Жеке, топтап және фронтальды.","Ауызша бақылау, жазбаша бақылау","Ағымдық, аралық және қорытынды","Тест"],"at":["Практикалық жұмыстар, машиналы бақылау","Жеке, топтап және фронтальды.","Ауызша бақылау, жазбаша бақылау","Ағымдық, аралық және қорытынды","Тест"],"c":1},{"n":156,"q":"Оқыту процесінің нәтижелілігін дидактикалық процесті оқыту жағдайымен бірлікте анықтау:","qt":"Оқыту процесінің нәтижелілігін дидактикалық процесті оқыту жағдайымен бірлікте анықтау:","a":["Жүйелеу","Оқыту","Бақылау","Тәрбиелеу","Диагностика."],"at":["Жүйелеу","Оқыту","Бақылау","Тәрбиелеу","Диагностика."],"c":4},{"n":157,"q":"Бағалау – :","qt":"Бағалау – :","a":["Тексеру нәтижесі","Бақылау әдісі","Тексеру процесі.","Бақылау құрылымы","Қарама-қарсы байланыс"],"at":["Тексеру нәтижесі","Бақылау әдісі","Тексеру процесі.","Бақылау құрылымы","Қарама-қарсы байланыс"],"c":2},{"n":158,"q":"Бақылаудың дидактикалық процестің барлық кезеңінде жүруін талап ететін принцип:","qt":"Бақылаудың дидактикалық процестің барлық кезеңінде жүруін талап ететін принцип:","a":["Жүйелілік.","Объективтілік","Көрнекілік","Ғылымилық","Саналылық"],"at":["Жүйелілік.","Объективтілік","Көрнекілік","Ғылымилық","Саналылық"],"c":0},{"n":159,"q":"И.П. Подласый бойынша оқыту әдістері тобы:","qt":"И.П. Подласый бойынша оқыту әдістері тобы:","a":["Теориялық","Диагностикалық","Сөздік.","Технологиялық","Мазмұндық"],"at":["Теориялық","Диагностикалық","Сөздік.","Технологиялық","Мазмұндық"],"c":2},{"n":160,"q":"Оқудан тыс жағдайында оқушылармен ұжымдық жұмыс жүргізу әдістемесін жасаған:","qt":"Оқудан тыс жағдайында оқушылармен ұжымдық жұмыс жүргізу әдістемесін жасаған:","a":["И.В. Смирнов","П.П. Демьянов","Н.К. Иванова.","М.И.Калинин","П.П.Подласый"],"at":["И.В. Смирнов","П.П. Демьянов","Н.К. Иванова.","М.И.Калинин","П.П.Подласый"],"c":2},{"n":161,"q":"Оқытудың жалпы заңдылықтары:","qt":"Оқытудың жалпы заңдылықтары:","a":["Оқыту мен тәрбиенің бірлігі.","Оқытудың бірізділігі","Оқыту тәсілі","Оқыту формасы","Оқыту субьектілері"],"at":["Оқыту мен тәрбиенің бірлігі.","Оқытудың бірізділігі","Оқыту тәсілі","Оқыту формасы","Оқыту субьектілері"],"c":0},{"n":162,"q":"Ауызша тексеру, жазбаша тексеру, практикалық жұмыстар:","qt":"Ауызша тексеру, жазбаша тексеру, практикалық жұмыстар:","a":["Бақылау түрлері","Тексеру құралдары","Диагностика","Бақылау әдістері.","Оқыту кезеңдері"],"at":["Бақылау түрлері","Тексеру құралдары","Диагностика","Бақылау әдістері.","Оқыту кезеңдері"],"c":3},{"n":163,"q":"Диктант:","qt":"Диктант:","a":["Тексеру процесі","Диагностика","Бақылау әдісі.","Сабақ элементі","Оқу әдісі"],"at":["Тексеру процесі","Диагностика","Бақылау әдісі.","Сабақ элементі","Оқу әдісі"],"c":2},{"n":164,"q":"Ұжымдық- танымдық іс-әрекеттің мынадай белгілі бар:","qt":"Ұжымдық- танымдық іс-әрекеттің мынадай белгілі бар:","a":["Бірынғай мақсаттық жалпы мотивтің болуы.","Жалпы іс-әрекеттін жоспары болуы","Іс-әрекеттер барысында оқушыға жағдай жасау және оларды басқару","Ұжымдық іс-әрекет барысында әрбір оқуышы өзіндік білімін көрсете алуы","Іс-әрекет барысында анықталған материалдар бойынша тұжырым жасау"],"at":["Бірынғай мақсаттық жалпы мотивтің болуы.","Жалпы іс-әрекеттін жоспары болуы","Іс-әрекеттер барысында оқушыға жағдай жасау және оларды басқару","Ұжымдық іс-әрекет барысында әрбір оқуышы өзіндік білімін көрсете алуы","Іс-әрекет барысында анықталған материалдар бойынша тұжырым жасау"],"c":0},{"n":165,"q":"Бір мезгілде бір оқушының ауызша жауап беруі, 2-3 оқушының тақтада жұмыс істеп сұрауға дайындалулары, қалғандарының өз орындарында жеке тапсырмаларды орындауы:","qt":"Бір мезгілде бір оқушының ауызша жауап беруі, 2-3 оқушының тақтада жұмыс істеп сұрауға дайындалулары, қалғандарының өз орындарында жеке тапсырмаларды орындауы:","a":["Комбинацияланған (нығыздалған).","Дараланған","Топтық","Жекеленген","Фронтальді"],"at":["Комбинацияланған (нығыздалған).","Дараланған","Топтық","Жекеленген","Фронтальді"],"c":0},{"n":166,"q":"Проблеманы қою:","qt":"Проблеманы қою:","a":["Не белгілі, не белгісіз және нені шешу керектігін анықтау.","Сұрақты анықтау","Қиындық себебін анықтау","Проблеманы шешу жолдарын көрсету","Болжам жасау"],"at":["Не белгілі, не белгісіз және нені шешу керектігін анықтау.","Сұрақты анықтау","Қиындық себебін анықтау","Проблеманы шешу жолдарын көрсету","Болжам жасау"],"c":0},{"n":167,"q":"Дидактикалық тест:","qt":"Дидактикалық тест:","a":["Оқу материалдарын игеру деңгейін анықтайтын стандарттандырылған тапсырмалар жиынтығы.","Оқыту материалы бойынша сұрақтар жиынтығы","Іскерліктер мен дағдылардың қалыптасу деңгейін анықтайтын жазбаша жұмыстар","Білімді бақылау процесі","Бақылау формасы"],"at":["Оқу материалдарын игеру деңгейін анықтайтын стандарттандырылған тапсырмалар жиынтығы.","Оқыту материалы бойынша сұрақтар жиынтығы","Іскерліктер мен дағдылардың қалыптасу деңгейін анықтайтын жазбаша жұмыстар","Білімді бақылау процесі","Бақылау формасы"],"c":0},{"n":168,"q":"Валидтілік, мықтылық, объективтілік.","qt":"Валидтілік, мықтылық, объективтілік.","a":["Тест түрлері","Тест құрылымы","Тест формалары","Тест нәтижелерін өңдеуге қойылатын талаптар","Тестіге қойылатын талаптар."],"at":["Тест түрлері","Тест құрылымы","Тест формалары","Тест нәтижелерін өңдеуге қойылатын талаптар","Тестіге қойылатын талаптар."],"c":4},{"n":169,"q":"Тестінің валидтілігі:","qt":"Тестінің валидтілігі:","a":["Оқушылардың дайындық деңгейіне сәйкестігі","Сұрақтардың оқушыларға түсініктілі, анықтығы","Жобаланған біліміділік деңгейін анықтауға сәйкестігі.","Бағдарламаға сәйкестігі","Білім беру мақсаты мен міндеттеріне сәйкестігі"],"at":["Оқушылардың дайындық деңгейіне сәйкестігі","Сұрақтардың оқушыларға түсініктілі, анықтығы","Жобаланған біліміділік деңгейін анықтауға сәйкестігі.","Бағдарламаға сәйкестігі","Білім беру мақсаты мен міндеттеріне сәйкестігі"],"c":2},{"n":170,"q":"Тестінің мықтылығы тәуелді:","qt":"Тестінің мықтылығы тәуелді:","a":["Тапсырмалардың әртүрлілігінен","Тапсырмалар қиындылығынан","Сұрақтың ұзындығынан","Тапсырмалар санынан.","Жауаптардың ұзындығынан"],"at":["Тапсырмалардың әртүрлілігінен","Тапсырмалар қиындылығынан","Сұрақтың ұзындығынан","Тапсырмалар санынан.","Жауаптардың ұзындығынан"],"c":3},{"n":171,"q":"Түсініктерді, фактілерді, теорияларды, заңдылықтарды игеру:","qt":"Түсініктерді, фактілерді, теорияларды, заңдылықтарды игеру:","a":["Іскерлік қалыптасуының көрсеткіштері","Дағды қалыптасуының көрсеткіштері","Тұлғалық қасиеттер қалыптасуының көрсеткіштері","Білім қалыптасуының көрсеткіштері.","Тәрбиелілік көрсеткіші"],"at":["Іскерлік қалыптасуының көрсеткіштері","Дағды қалыптасуының көрсеткіштері","Тұлғалық қасиеттер қалыптасуының көрсеткіштері","Білім қалыптасуының көрсеткіштері.","Тәрбиелілік көрсеткіші"],"c":3},{"n":172,"q":"Оқыту процесінің компоненті:","qt":"Оқыту процесінің компоненті:","a":["Оқыту бағдарламасы","Сабақ","Оқыту жоспары","Мұғалім іс-әрекеті","Оқыту мазмұны."],"at":["Оқыту бағдарламасы","Сабақ","Оқыту жоспары","Мұғалім іс-әрекеті","Оқыту мазмұны."],"c":4},{"n":173,"q":"Оқыту процесіндегі бақылау функциясы:","qt":"Оқыту процесіндегі бақылау функциясы:","a":["Жүйеқұраушы","Қалыптастырушы","Жетекшілік","Реттеушілік","Ынталандыру."],"at":["Жүйеқұраушы","Қалыптастырушы","Жетекшілік","Реттеушілік","Ынталандыру."],"c":4},{"n":174,"q":"Қандай бақылау принципі оқыту нәтижесін анықтау мұғалім тұлғасынан тәуелсіз болуын талап етеді?","qt":"Қандай бақылау принципі оқыту нәтижесін анықтау мұғалім тұлғасынан тәуелсіз болуын талап етеді?","a":["Жүйелілік","Көрнекілік","Саналалық","Объективтілік.","Беріктік"],"at":["Жүйелілік","Көрнекілік","Саналалық","Объективтілік.","Беріктік"],"c":3},{"n":175,"q":"Әр сабақта оқушылардың оқу материалдарын игеруін жүйелі түрде бақылау:","qt":"Әр сабақта оқушылардың оқу материалдарын игеруін жүйелі түрде бақылау:","a":["Ағымдық бақылау.","Тақырыптық бақылау","Аралық бақылау","Қорытынды бақылау","Оқыту әдісі"],"at":["Ағымдық бақылау.","Тақырыптық бақылау","Аралық бақылау","Қорытынды бақылау","Оқыту әдісі"],"c":0},{"n":176,"q":"Әр түрлі деңгейдегі басқару субъектілерінің оның барлық звен-оларымен (министрліктен оқыту-тәрбие мекемелеріне дейін) жүйелі, жоспарлы және мақсатты бағытталған өз-ара іс-әрекеттері:","qt":"Әр түрлі деңгейдегі басқару субъектілерінің оның барлық звен-оларымен (министрліктен оқыту-тәрбие мекемелеріне дейін) жүйелі, жоспарлы және мақсатты бағытталған өз-ара іс-әрекеттері:","a":["Білім беруді дианостикалау","Білім беруді жобалау","Білім беруді басқару.","Білім беруді жоспарлау","Басқару деғгейлері"],"at":["Білім беруді дианостикалау","Білім беруді жобалау","Білім беруді басқару.","Білім беруді жоспарлау","Басқару деғгейлері"],"c":2},{"n":177,"q":"Анықталған мақсатқа жетуді қамтамасыз ететін, басқарғанда сақталатын негізгі ережелер,оған қойылатын талаптар:","qt":"Анықталған мақсатқа жетуді қамтамасыз ететін, басқарғанда сақталатын негізгі ережелер,оған қойылатын талаптар:","a":["Басқару заңдылықтары","Басқару жағдайы","Басқару кезеңдері","Басқару әдістері","Басқару принциптері."],"at":["Басқару заңдылықтары","Басқару жағдайы","Басқару кезеңдері","Басқару әдістері","Басқару принциптері."],"c":4},{"n":178,"q":"Білім беру мекемесінің іс-әрекетін, құрылымын анықтайтын ережелер жиынтығы:","qt":"Білім беру мекемесінің іс-әрекетін, құрылымын анықтайтын ережелер жиынтығы:","a":["Білім беру туралы заң","Конституция","Білім беру туралы концепциялар","Устав.","Оқыту жоспары"],"at":["Білім беру туралы заң","Конституция","Білім беру туралы концепциялар","Устав.","Оқыту жоспары"],"c":3},{"n":179,"q":"Демократияландыру және гуманизацияландыру, жүйелілігіr және тұтастық, коллегиялық басқарудағы жекелік:","qt":"Демократияландыру және гуманизацияландыру, жүйелілігіr және тұтастық, коллегиялық басқарудағы жекелік:","a":["Басқару әдістері","Басқару құралдары","Басқару принциптері.","Басқару заңдылықтары","Басқару тәсілдері"],"at":["Басқару әдістері","Басқару құралдары","Басқару принциптері.","Басқару заңдылықтары","Басқару тәсілдері"],"c":2},{"n":180,"q":"Мектептегі басқару жүйесінің деңгейлері:","qt":"Мектептегі басқару жүйесінің деңгейлері:","a":["Оқыту жоспары, оқыту бағдарламалары, сбақ жоспары","Бастауыш сыныптар, орта сыныптар, жоғары сыныптар","Ата-налар, мектеп ұжымы, оқушылар ұжымы","Мектеп директоры, мектеп директорының орынбасары, мұғалімдер, оқушылар.","Мұғалімдер, көмекші персоналдар"],"at":["Оқыту жоспары, оқыту бағдарламалары, сбақ жоспары","Бастауыш сыныптар, орта сыныптар, жоғары сыныптар","Ата-налар, мектеп ұжымы, оқушылар ұжымы","Мектеп директоры, мектеп директорының орынбасары, мұғалімдер, оқушылар.","Мұғалімдер, көмекші персоналдар"],"c":3},{"n":181,"q":"Мектеп кеңесі:","qt":"Мектеп кеңесі:","a":["Жоғарғы басқару субъектісі тағайындайтын орган","Мүшелерін директор тағайындайтын жеке басқару органы","Коллегиалдық басқару органы.","Ата-аналарды қоғамдық органы","Оқушылардың қоғамдық органы"],"at":["Жоғарғы басқару субъектісі тағайындайтын орган","Мүшелерін директор тағайындайтын жеке басқару органы","Коллегиалдық басқару органы.","Ата-аналарды қоғамдық органы","Оқушылардың қоғамдық органы"],"c":2},{"n":182,"q":"Басқарудағы авторитаризмді, субъективтілікті жоюға бағытталған басқару принципі:","qt":"Басқарудағы авторитаризмді, субъективтілікті жоюға бағытталған басқару принципі:","a":["Орталықтандыру мен орталықсыздандырудың үйлесімдігі","Басқарудағы ақпараттың объективтілігі мен толықтығы","Коллегиалдық және жеке басқару бірлігі.","Басқаруды демократияляандыру","Жүйелілік және тұтастық"],"at":["Орталықтандыру мен орталықсыздандырудың үйлесімдігі","Басқарудағы ақпараттың объективтілігі мен толықтығы","Коллегиалдық және жеке басқару бірлігі.","Басқаруды демократияляандыру","Жүйелілік және тұтастық"],"c":2},{"n":183,"q":"Басшылардың, мұғалімдердің, оқушылардың және ата-аналардың инициативасын және µзіндік іс-әрекеттерін дамытуға бағытталған басқару принципі:","qt":"Басшылардың, мұғалімдердің, оқушылардың және ата-аналардың инициативасын және µзіндік іс-әрекеттерін дамытуға бағытталған басқару принципі:","a":["Басқаруды демократияляандыру.","Орталықтандыру мен орталықсыздандырудың үйлесімдігі","Жүйелілік және тұтастық","Басқарудағы ақпараттың объективтілігі мен толықтығы","Коллегиалдық және жеке басқару бірлігі"],"at":["Басқаруды демократияляандыру.","Орталықтандыру мен орталықсыздандырудың үйлесімдігі","Жүйелілік және тұтастық","Басқарудағы ақпараттың объективтілігі мен толықтығы","Коллегиалдық және жеке басқару бірлігі"],"c":0},{"n":184,"q":"Мұғалімдерді жұмысқа алу, оларды жұмыстан босату:","qt":"Мұғалімдерді жұмысқа алу, оларды жұмыстан босату:","a":["Мектеп диреторының оқу ісі жөніндегі орынбасарының міндеті","Мектеп диреторының тәрбие ісі жөніндегі орынбасарының міндеті","Мектеп кеңесінің","Мектеп директорының.","Білім беру жергілікті басқармасының міндеті"],"at":["Мектеп диреторының оқу ісі жөніндегі орынбасарының міндеті","Мектеп диреторының тәрбие ісі жөніндегі орынбасарының міндеті","Мектеп кеңесінің","Мектеп директорының.","Білім беру жергілікті басқармасының міндеті"],"c":3},{"n":185,"q":"Мектептің әдістемелік жұмысын ұйымдастыру формасы:","qt":"Мектептің әдістемелік жұмысын ұйымдастыру формасы:","a":["Педагогикалық кенес","Мектеп кенесі","Оқушылар комитеті","Ата-аналар комитеті","Әдістемелік күн."],"at":["Педагогикалық кенес","Мектеп кенесі","Оқушылар комитеті","Ата-аналар комитеті","Әдістемелік күн."],"c":4},{"n":186,"q":"Мұғалімдердің әдістемелік деңгейін көтеру:","qt":"Мұғалімдердің әдістемелік деңгейін көтеру:","a":["Мектеп кеңесінің функциясы","Педагогикалық кеңестің функциясы","Ата-аналар комитетінің функциясы","Оқушылар комитетінің функциясы","Әдістемелік кеңестің функциясы."],"at":["Мектеп кеңесінің функциясы","Педагогикалық кеңестің функциясы","Ата-аналар комитетінің функциясы","Оқушылар комитетінің функциясы","Әдістемелік кеңестің функциясы."],"c":4},{"n":187,"q":"Мектеп директорының орынбасарын тағайындайтын:","qt":"Мектеп директорының орынбасарын тағайындайтын:","a":["Ата-аналар комитеті","Мектеп директоры.","Мектеп кеңесі","Оқушылар ұжымы","Педагогикалық кеңес"],"at":["Ата-аналар комитеті","Мектеп директоры.","Мектеп кеңесі","Оқушылар ұжымы","Педагогикалық кеңес"],"c":1},{"n":188,"q":"Мектеп жоспары түрлері:","qt":"Мектеп жоспары түрлері:","a":["Перспективті, жылдық, ағымдық.","Сабақ жоспары, тәрбие іс-шаралары жоспары","Ағымдық, аралық, қорытынды","Оқыту жоспары, тәрбие жоспары","Ата-аналармен жұмыс жоспары"],"at":["Перспективті, жылдық, ағымдық.","Сабақ жоспары, тәрбие іс-шаралары жоспары","Ағымдық, аралық, қорытынды","Оқыту жоспары, тәрбие жоспары","Ата-аналармен жұмыс жоспары"],"c":0},{"n":189,"q":"Оқу-тәрбие процесін жетілдіру мәселелерімен айналысатын тұрақты жұмыс істейтін орган:","qt":"Оқу-тәрбие процесін жетілдіру мәселелерімен айналысатын тұрақты жұмыс істейтін орган:","a":[". Мектеп кеңесі","Педагогикалық кеңес.","Ата-аналар комитеті","Әдістемелік кеңес","Жас мұғалім мектебі"],"at":[". Мектеп кеңесі","Педагогикалық кеңес.","Ата-аналар комитеті","Әдістемелік кеңес","Жас мұғалім мектебі"],"c":1},{"n":190,"q":"Мектептің жылдық жоспарын бекітеді, мектеп жұмысының қорытындысын шығарады:","qt":"Мектептің жылдық жоспарын бекітеді, мектеп жұмысының қорытындысын шығарады:","a":["Педагогикалық кеңес.","Әдістемелік кеңес","Ата-аналар комитеті","Мектеп кеңесі","Оқушылар ұжымы"],"at":["Педагогикалық кеңес.","Әдістемелік кеңес","Ата-аналар комитеті","Мектеп кеңесі","Оқушылар ұжымы"],"c":0},{"n":191,"q":"Педагогикалық кеңестің төрағасы:","qt":"Педагогикалық кеңестің төрағасы:","a":["Мектеп диреторының тәрбие ісі жөніндегі орынбасары","Мектеп директоры.","Мектеп диреторының оқу ісі жөніндегі орынбасары","Ата-аналар көмитетінің төрағасы","Ең беделді педагог"],"at":["Мектеп диреторының тәрбие ісі жөніндегі орынбасары","Мектеп директоры.","Мектеп диреторының оқу ісі жөніндегі орынбасары","Ата-аналар көмитетінің төрағасы","Ең беделді педагог"],"c":1},{"n":192,"q":"Пәндік әдістемелік бірлестік:","qt":"Пәндік әдістемелік бірлестік:","a":["Бір мектептегі кез келген пән мұғалімдерінен құралады","Мектептің тәжірибелі мұғалімдерінен тұрады","Бір немесе бірнеше мектептің бір пән мұғалімдерінен құралады.","Ата-аналармен мектеп ұжымы өкілдерінен құралады","Мектеп басшыларынан құралады"],"at":["Бір мектептегі кез келген пән мұғалімдерінен құралады","Мектептің тәжірибелі мұғалімдерінен тұрады","Бір немесе бірнеше мектептің бір пән мұғалімдерінен құралады.","Ата-аналармен мектеп ұжымы өкілдерінен құралады","Мектеп басшыларынан құралады"],"c":2},{"n":193,"q":"Мектепте әдістемелік жұмысты ұйымдастыру формасына жатпайды:","qt":"Мектепте әдістемелік жұмысты ұйымдастыру формасына жатпайды:","a":["Пәндік-әдістемелік бірлестік","Проблемалық семинар","Мектеп кеңесі.","Әдістемелік күн","Әдістемелік кеңес"],"at":["Пәндік-әдістемелік бірлестік","Проблемалық семинар","Мектеп кеңесі.","Әдістемелік күн","Әдістемелік кеңес"],"c":2},{"n":194,"q":"Педагогикалық талдау мәні:","qt":"Педагогикалық талдау мәні:","a":["Педагог жұмысындағы кемшіліктерді табу","Мектеп басшылығы мен мұғалімдер арасындағы қарама-қарсы","Оқушылардың үлгерімін көтеру","Педагогикалық процестің даму тенденциялары мен жағдайын анықтау, оны басқару туралы ұсыныстар жасау.","Оқушылар іс-әрекеттерін басқаруды жетілдіру"],"at":["Педагог жұмысындағы кемшіліктерді табу","Мектеп басшылығы мен мұғалімдер арасындағы қарама-қарсы","Оқушылардың үлгерімін көтеру","Педагогикалық процестің даму тенденциялары мен жағдайын анықтау, оны басқару туралы ұсыныстар жасау.","Оқушылар іс-әрекеттерін басқаруды жетілдіру"],"c":3},{"n":195,"q":"Педагогикалық кеңестің жұмысы жоспарланады:","qt":"Педагогикалық кеңестің жұмысы жоспарланады:","a":["Календарлық жоспарда","Мектептің жұмысының жылдық жоспарында.","Мектеп директорының жеке жоспарында","Мектептің тәрбие жоспарында","Мектеп директоры орныбасарының жеке жоспарында"],"at":["Календарлық жоспарда","Мектептің жұмысының жылдық жоспарында.","Мектеп директорының жеке жоспарында","Мектептің тәрбие жоспарында","Мектеп директоры орныбасарының жеке жоспарында"],"c":1},{"n":196,"q":"Мұғалімдердің теориялық және практикалық дайындықтарының бірлігін қамтамасыз етуге бағытталған әдістемелік жұмыс формасы:","qt":"Мұғалімдердің теориялық және практикалық дайындықтарының бірлігін қамтамасыз етуге бағытталған әдістемелік жұмыс формасы:","a":["Әдістемелік күн","Пәндік-әдістемелік бірлестік","Әдістемелік кеңес","Проблемалық семинар және практикум.","Жас мұғалім мектебі"],"at":["Әдістемелік күн","Пәндік-әдістемелік бірлестік","Әдістемелік кеңес","Проблемалық семинар және практикум.","Жас мұғалім мектебі"],"c":3},{"n":197,"q":"Педагогикалық ұжымның, жеке мұғалімнің іс-әрекетіндегі нақты бір бағытты тексеру:","qt":"Педагогикалық ұжымның, жеке мұғалімнің іс-әрекетіндегі нақты бір бағытты тексеру:","a":["Ағымдық бақылау","Аралық бақылау","Фронтальді бақылау","Тақырыптық бақылау.","Қорытынды бақылау"],"at":["Ағымдық бақылау","Аралық бақылау","Фронтальді бақылау","Тақырыптық бақылау.","Қорытынды бақылау"],"c":3},{"n":198,"q":"Педагогикалық ұжымның, жеке мұғалімнің іс-әрекетіндегі барлық бағыттарын тексеру:","qt":"Педагогикалық ұжымның, жеке мұғалімнің іс-әрекетіндегі барлық бағыттарын тексеру:","a":["Ағымдық бақылау","Аралық бақылау","Тақырыптық бақылау","Фронтальді бақылау.","Қорытынды бақылау"],"at":["Ағымдық бақылау","Аралық бақылау","Тақырыптық бақылау","Фронтальді бақылау.","Қорытынды бақылау"],"c":3},{"n":199,"q":"Мектеп құжаттарын тексеру, бақылау, ауызша және жазбаша бақылау жұмыстары, анкета алу, озық педагогикалық тәжірибені зерттеу:","qt":"Мектеп құжаттарын тексеру, бақылау, ауызша және жазбаша бақылау жұмыстары, анкета алу, озық педагогикалық тәжірибені зерттеу:","a":["Мектепішілік бақылау формалары","Мектепішілік бақылау әдістері.","Мектепішілік бақылау түрлері","Мектепішілік бақылау құралдары","Басқару әдістері"],"at":["Мектепішілік бақылау формалары","Мектепішілік бақылау әдістері.","Мектепішілік бақылау түрлері","Мектепішілік бақылау құралдары","Басқару әдістері"],"c":1},{"n":200,"q":"Педагогикалық талдау объектісі:","qt":"Педагогикалық талдау объектісі:","a":["Мектептің ата-аналармен жұмысы","Сабақ, тәрбие шаралары.","Мектеп құжаттары","Мұғалім, оқушы тұлғалары","Мұғалім, оқушы іс-әрекеттері"],"at":["Мектептің ата-аналармен жұмысы","Сабақ, тәрбие шаралары.","Мектеп құжаттары","Мұғалім, оқушы тұлғалары","Мұғалім, оқушы іс-әрекеттері"],"c":1}];
+    const N = DB.length, SIZE = 25, BLOCKS = Math.ceil(N / SIZE);
+    const LS = { best: "plt_ped_best_v1", name: "plt_ml_name", hint: "plt_ml_hint", mode: "plt_ped_mode", dur: "plt_ped_dur" };
+    const $ = (id) => document.getElementById(id);
+    const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    const load = (k, d) => { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } };
+    const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { } };
+
+    let durMin = Math.max(1, Math.min(300, parseInt(load(LS.dur, 40), 10) || 40));
+    let LIMIT = durMin * 60;
+    function renderDur() { $("durVal").textContent = durMin + " мин."; }
+    renderDur();
+
+    let S = null;          // текущая сессия
+    let showAll = false;   // все вопросы лентой
+    let hint = !!load(LS.hint, false);
+    let tick = null;
+    let timerT0 = Date.now();
+
+    function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1));[a[i], a[j]] = [a[j], a[i]]; } return a; }
+    function blockIds(b) { const s = b * SIZE; return Array.from({ length: Math.min(SIZE, N - s) }, (_, i) => s + i); }
+    function randomIds() { return shuffle(Array.from({ length: N }, (_, i) => i)).slice(0, SIZE); }
+    function fmt(sec) { sec = Math.max(0, Math.round(sec)); const h = Math.floor(sec / 3600), m = Math.floor(sec % 3600 / 60), s = sec % 60; return [h, m, s].map((x) => String(x).padStart(2, "0")).join(":"); }
+    function correctPos(i) { const it = S.items[i]; return it.order.indexOf(DB[it.id].c); }
+    function confirmedAnswer(i) { return S.confirmed[i] ? S.selectedOption[i] : null; }
+    function answeredCount() { return S.confirmed.filter(Boolean).length; }
+    function modeLabel(m) {
+      if (m.type === "block") { const ids = blockIds(m.b); return `Блок ${m.b + 1}: ${ids[0] + 1}–${ids[ids.length - 1] + 1}`; }
+      if (m.type === "random") return "Случайные 25";
+      return `Работа над ошибками (${m.count})`;
+    }
+
+    /* ---------- сессия ---------- */
+    function start(mode, ids) {
+      const items = ids.map((id) => ({ id, order: shuffle([0, 1, 2, 3, 4]) }));
+      const selectedOption = items.map((it) => it.order.indexOf(DB[it.id].c));
+      const confirmed = items.map((_, i) => i === 0);
+      S = { mode, items, selectedOption, confirmed, star: ids.map(() => false), cur: 0, done: false, dirty: false, res: null, showAllRes: false };
+      showAll = false;
+      if (mode.type !== "errors") save(LS.mode, mode);
+      clearInterval(tick); tick = setInterval(updTimer, 1000);
+      render(); updTimer(); window.scrollTo(0, 0);
+    }
+    function startMode(mode) {
+      if (mode.type === "block") start(mode, blockIds(mode.b));
+      else start({ type: "random" }, randomIds());
+    }
+    function busy() { return S && !S.done && S.dirty; }
+    function nextMode(m) {
+      const base = m.type === "errors" ? m.from : m;
+      if (base.type === "block") return { type: "block", b: (base.b + 1) % BLOCKS };
+      return { type: "random" };
+    }
+    function prevMode(m) {
+      const base = m.type === "errors" ? m.from : m;
+      if (base.type === "block") return { type: "block", b: (base.b - 1 + BLOCKS) % BLOCKS };
+      return { type: "random" };
+    }
+
+    /* ---------- таймер ---------- */
+    function updTimer() {
+      if (!S) return;
+      const el = $("timer");
+      if (S.done) { el.textContent = "00:00:00"; el.classList.remove("warn"); return; }
+      const elapsed = Math.max(0, (Date.now() - timerT0) / 1000);
+      const rem = elapsed % LIMIT;
+      const left = rem === 0 && elapsed > 0 ? LIMIT : LIMIT - rem;
+      el.textContent = fmt(left);
+      el.classList.toggle("warn", left <= 300);
+    }
+    $("durRow").addEventListener("dblclick", () => {
+      if ($("durInp")) return;
+      window.getSelection?.().removeAllRanges();
+      $("durVal").innerHTML = `<input id="durInp" type="text" inputmode="numeric" value="${durMin}" style="width:34px;font:inherit;color:inherit;border:0;border-bottom:1px solid #1f4e79;background:transparent;outline:none;padding:0;text-align:center"> мин.`;
+      const inp = $("durInp");
+      inp.focus();
+      inp.select();
+      const doneEdit = (apply) => {
+        if (!inp.isConnected) return;
+        if (apply) {
+          const v = parseInt(inp.value, 10);
+          if (Number.isFinite(v) && v >= 1 && v <= 300) {
+            durMin = v;
+            LIMIT = durMin * 60;
+            save(LS.dur, durMin);
+            timerT0 = Date.now();
+          }
+        }
+        renderDur();
+        updTimer();
+      };
+      inp.addEventListener("blur", () => doneEdit(true));
+      inp.addEventListener("keydown", (e) => {
+        if (e.key === "Enter") { e.preventDefault(); doneEdit(true); }
+        else if (e.key === "Escape") { e.preventDefault(); doneEdit(false); }
+      });
+    });
+
+    /* ---------- переключение блоков ---------- */
+    $("prevBlk").onclick = () => startMode(prevMode(S.mode));
+    $("nextBlk").onclick = () => startMode(nextMode(S.mode));
+
+    /* ---------- отрисовка ---------- */
+    function optRows(i, review) {
+      const it = S.items[i], q = DB[it.id], a = review ? confirmedAnswer(i) : S.selectedOption[i], cp = correctPos(i);
+      return it.order.map((src, p) => {
+        let cls = "opt";
+        if (a === p) cls += " sel";
+        const reveal = review || hint;
+        if (reveal && p === cp) cls += " ok";
+        if (reveal && a === p && p !== cp) cls += " bad";
+        let tag = "";
+        if (review && p === cp) tag = `<span class="tag">верный ответ</span>`;
+        else if (review && a === p) tag = `<span class="tag">ваш ответ</span>`;
+        return `<div class="${cls}" ${review ? "" : `data-i="${i}" data-p="${p}"`}><span class="rd"></span><span class="ot">${q.a[src]}</span>${tag}</div>`;
+      }).join("");
+    }
+    function qCard(i, single) {
+      const it = S.items[i], q = DB[it.id], tot = S.items.length;
+      let head;
+      if (single) {
+        const opts = S.items.map((_, k) => `<option value="${k}"${k === i ? " selected" : ""}>Вопрос № ${k + 1}</option>`).join("");
+        head = `<button class="arr" data-go="-1" ${i === 0 ? "disabled" : ""} aria-label="Предыдущий">&#8249;</button><select class="qsel" id="qsel">${opts}</select><button class="arr" data-go="1" ${i === tot - 1 ? "disabled" : ""} aria-label="Следующий">&#8250;</button>`;
+      } else head = `<span class="qlabel">Вопрос № ${i + 1}</span>`;
+      head += `<button class="star${S.star[i] ? " on" : ""}" data-star="${i}" title="Отметить вопрос">&#9733;</button>`;
+      return `<div class="qcard" id="qc${i}"><div class="qhead">${head}</div><div class="qtext">${q.q}</div><div class="opts">${optRows(i, false)}</div></div>`;
+    }
+    function navHtml() {
+      const tot = S.items.length;
+      const sq = S.items.map((_, k) => {
+        let c = "n";
+        if (S.confirmed[k]) c += " ans";
+        if (k === S.cur) c += " cur";
+        if (S.star[k]) c += " st";
+        return `<button class="${c}" data-nav="${k}">${k + 1}</button>`;
+      }).join("");
+      const all = answeredCount() === tot;
+      return `<div class="nav"><div class="sq">${sq}</div><button class="fin${all ? " go" : ""}" id="finBtn">Завершить</button></div>`;
+    }
+    function render() {
+      const tot = S.items.length;
+      $("answered").textContent = `Вы ответили на ${answeredCount()} из ${tot}`;
+      $("allBtn").textContent = showAll ? "Показать один вопрос" : "Показать все вопросы";
+      $("allBtn").style.visibility = S.done ? "hidden" : "visible";
+      $("hintBtn").classList.toggle("on", hint);
+      const w = $("qwrap");
+      if (S.done) { w.className = "panel qwrap res"; w.innerHTML = resultsHtml(); return; }
+      if (showAll) { w.className = "panel qwrap many"; w.innerHTML = S.items.map((_, k) => qCard(k, false)).join("") + navHtml(); }
+      else { w.className = "panel qwrap"; w.innerHTML = qCard(S.cur, true) + navHtml(); }
+    }
+    function go(k) {
+      if (!S || S.done) return;
+      S.cur = Math.max(0, Math.min(S.items.length - 1, k));
+      render();
+      if (showAll) { const el = $("qc" + S.cur); if (el) el.scrollIntoView({ behavior: "smooth", block: "start" }); }
+    }
+    function choose(i, p) {
+      if (!S || S.done) return;
+      S.selectedOption[i] = p;
+      S.confirmed[i] = true;
+      S.cur = i;
+      S.dirty = true;
+      const y = window.scrollY; render(); if (showAll) window.scrollTo(0, y);
+    }
+
+    /* ---------- завершение ---------- */
+    function finish(auto) {
+      if (!S || S.done) return;
+      const tot = S.items.length;
+      clearInterval(tick);
+      const spent = Math.min(LIMIT, (Date.now() - timerT0) / 1000);
+      let score = 0; const wrong = [];
+      S.items.forEach((_, k) => { if (confirmedAnswer(k) === correctPos(k)) score++; else wrong.push(k); });
+      let prevBest = null, isBest = false;
+      if (S.mode.type === "block") {
+        const best = load(LS.best, {}); prevBest = best[S.mode.b] || null;
+        if (!prevBest || score > prevBest.s) { best[S.mode.b] = { s: score, t: tot, d: new Date().toISOString().slice(0, 10) }; save(LS.best, best); isBest = true; }
+      }
+      S.done = true; S.res = { score, tot, spent, wrong, prevBest, isBest, auto: !!auto };
+      showAll = false; render(); updTimer(); window.scrollTo(0, 0);
+    }
+    function reviewCard(k) {
+      const q = DB[S.items[k].id], a = confirmedAnswer(k), ok = a === correctPos(k);
+      const st = a === null ? "без ответа" : ok ? "верно" : "ошибка";
+      return `<div class="rv"><div class="h">Вопрос № ${k + 1} · в базе № ${q.n} · ${st}</div><div class="qtext">${q.q}</div><div class="opts">${optRows(k, true)}</div></div>`;
+    }
+    function resultsHtml() {
+      const r = S.res, pct = Math.round(r.score / r.tot * 100);
+      const bestTxt = S.mode.type === "block" ? (r.isBest ? `${r.score}/${r.tot} (новый рекорд)` : `${r.prevBest.s}/${r.prevBest.t}`) : "—";
+      const nm = nextMode(S.mode);
+      const nextTxt = nm.type === "block" ? `Следующие 25 вопросов → (${modeLabel(nm).replace(/^Блок \d+: /, "")})` : "Следующие 25 вопросов →";
+      const sq = S.items.map((_, k) => { const a = confirmedAnswer(k); const c = a === null ? "r-none" : a === correctPos(k) ? "r-ok" : "r-bad"; return `<button class="n ${c}" data-rv="${k}">${k + 1}</button>`; }).join("");
+      const list = S.showAllRes ? S.items.map((_, k) => k) : r.wrong;
+      const body = list.length ? list.map(reviewCard).join("") : `<div class="empty">Ошибок нет — все ответы верные.</div>`;
+      return `<h2>${r.auto ? "Время вышло — тестирование завершено" : "Тестирование завершено"}</h2>
+  <div class="score${pct < 50 ? " low" : ""}"><b>${r.score}</b><span>из ${r.tot} · ${pct}%</span></div>
+  <div class="grid">
+    <div>Набор<b>${esc(modeLabel(S.mode))}</b></div>
+    <div>Затраченное время<b>${fmt(r.spent)}</b></div>
+    <div>Ошибок / без ответа<b>${r.wrong.filter((k) => confirmedAnswer(k) !== null).length} / ${r.wrong.filter((k) => confirmedAnswer(k) === null).length}</b></div>
+    <div>Лучший результат блока<b>${bestTxt}</b></div>
+  </div>
+  <div class="acts">
+    <button class="pri" id="rNext">${nextTxt}</button>
+    <button id="rErr" ${r.wrong.length ? "" : "disabled"}>Отработать только ошибки (${r.wrong.length})</button>
+    <button id="rAgain">Пройти блок заново</button>
+  </div>
+  <div class="sq" style="margin-bottom:12px">${sq}</div>
+  <label class="tog"><input type="checkbox" id="rAll" ${S.showAllRes ? "checked" : ""}> Показать все ${r.tot}</label>
+  ${body}`;
+    }
+
+    /* ---------- события ---------- */
+    document.addEventListener("click", (e) => {
+      const t = e.target;
+      const opt = t.closest(".opt[data-i]");
+      if (opt) { choose(+opt.dataset.i, +opt.dataset.p); return; }
+      const g = t.closest("[data-go]"); if (g) { go(S.cur + +g.dataset.go); return; }
+      const nv = t.closest("[data-nav]"); if (nv) { go(+nv.dataset.nav); return; }
+      const st = t.closest("[data-star]"); if (st) { const k = +st.dataset.star; S.star[k] = !S.star[k]; const y = window.scrollY; render(); if (showAll) window.scrollTo(0, y); return; }
+      const rv = t.closest("[data-rv]"); if (rv) { S.showAllRes = true; render(); const el = document.querySelectorAll(".rv")[+rv.dataset.rv]; if (el) el.scrollIntoView({ behavior: "smooth", block: "center" }); return; }
+      if (t.id === "finBtn") finish(false);
+      else if (t.id === "rNext") startMode(nextMode(S.mode));
+      else if (t.id === "rAgain") start(S.mode, S.items.map((it) => it.id));
+      else if (t.id === "rErr") { const base = S.mode.type === "errors" ? S.mode.from : S.mode; const ids = S.res.wrong.map((k) => S.items[k].id); start({ type: "errors", from: base, count: ids.length }, ids); }
+    });
+    document.addEventListener("change", (e) => {
+      if (e.target.id === "qsel") { go(+e.target.value); e.target.blur(); }
+      else if (e.target.id === "rAll") { S.showAllRes = e.target.checked; render(); }
+    });
+    $("allBtn").onclick = () => { if (S.done) return; showAll = !showAll; render(); if (showAll) { const el = $("qc" + S.cur); if (el) el.scrollIntoView({ block: "start" }); } else window.scrollTo(0, 0); };
+    $("hintBtn").onclick = () => { hint = !hint; save(LS.hint, hint); const y = window.scrollY; render(); window.scrollTo(0, y); };
+    const fio = $("fio");
+    fio.textContent = load(LS.name, "Студент") || "Студент";
+    fio.addEventListener("blur", () => { const v = fio.textContent.trim() || "Студент"; fio.textContent = v; save(LS.name, v); });
+    fio.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); fio.blur(); } });
+    document.addEventListener("keydown", (e) => {
+      const inField = e.target.isContentEditable || /^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName);
+      if (e.altKey && (e.key === "ArrowLeft" || e.key === "ArrowRight") && S) {
+        e.preventDefault(); startMode(e.key === "ArrowLeft" ? prevMode(S.mode) : nextMode(S.mode)); return;
+      }
+      if (e.key === "/" && !inField) { e.preventDefault(); $("sq").focus(); $("sq").select(); return; }
+      if (!S || S.done || e.ctrlKey || e.metaKey || e.altKey) return;
+      const tg = e.target;
+      if (tg.isContentEditable || /^(INPUT|SELECT|TEXTAREA)$/.test(tg.tagName)) return;
+      if (/^[1-5]$/.test(e.key)) { choose(S.cur, +e.key - 1); e.preventDefault(); }
+      else if (e.key === "ArrowLeft") { go(S.cur - 1); e.preventDefault(); }
+      else if (e.key === "ArrowRight" || e.key === " " || e.key === "Enter") { go(S.cur + 1); e.preventDefault(); }
+    });
+
+    /* ---------- поиск по всей базе с заменой текущего слота ---------- */
+    const normS = (x) => String(x).toLowerCase()
+      .replace(/ё/g, "е")
+      .replace(/ә/g, "а").replace(/ғ/g, "г").replace(/қ/g, "к")
+      .replace(/ң/g, "н").replace(/ө/g, "о").replace(/ұ/g, "у")
+      .replace(/ү/g, "у").replace(/һ/g, "х").replace(/і/g, "и");
+    const IDX = DB.map((q) => normS(q.qt + "\n" + q.at.join("\n")));
+    let sHits = [], sSel = -1;
+    function searchAll(v) {
+      const w = normS(v).trim().split(/\s+/).filter(Boolean);
+      if (!w.length) return [];
+      const r = [];
+      for (let i = 0; i < N; i++) if (w.every((x) => IDX[i].includes(x))) r.push(i);
+      return r;
+    }
+    function drawHits() {
+      const box = $("sres");
+      if (!sHits.length) { box.innerHTML = `<div class="sr none">Ничего не найдено</div>`; box.hidden = false; return; }
+      const shown = sHits.slice(0, 30);
+      box.innerHTML = `<div class="sr cnt">Найдено: ${sHits.length}${sHits.length > 30 ? " (показаны первые 30)" : ""}</div>` +
+        shown.map((i, k) => `<div class="sr${k === sSel ? " on" : ""}" data-sr="${i}">№ ${DB[i].n} · блок ${Math.floor(i / SIZE) + 1}<span>${esc(DB[i].qt)}</span></div>`).join("");
+      box.hidden = false;
+      const on = box.querySelector(".sr.on"); if (on) on.scrollIntoView({ block: "nearest" });
+    }
+    function replaceCurrentSlot(dbIndex) {
+      if (!S || S.done) return;
+      const slot = S.cur;
+      const order = shuffle([0, 1, 2, 3, 4]);
+      S.items[slot] = { id: dbIndex, order };
+      S.selectedOption[slot] = order.indexOf(DB[dbIndex].c);
+      S.confirmed[slot] = false;
+      S.dirty = true;
+      $("sq").value = "";
+      sHits = [];
+      sSel = -1;
+      $("sres").hidden = true;
+      $("sq").blur();
+      const y = window.scrollY;
+      render();
+      if (showAll) window.scrollTo(0, y);
+    }
+    $("sq").addEventListener("input", (e) => {
+      const v = e.target.value;
+      if (!normS(v).trim().length) { $("sres").hidden = true; sHits = []; sSel = -1; return; }
+      sHits = searchAll(v);
+      sSel = sHits.length ? 0 : -1;
+      drawHits();
+    });
+    $("sq").addEventListener("focus", (e) => {
+      const v = e.target.value;
+      if (!normS(v).trim().length) return;
+      sHits = searchAll(v);
+      sSel = sHits.length ? 0 : -1;
+      drawHits();
+    });
+    $("sq").addEventListener("keydown", (e) => {
+      const lim = Math.min(sHits.length, 30);
+      if (e.key === "ArrowDown" && lim) { sSel = (sSel + 1) % lim; drawHits(); e.preventDefault(); }
+      else if (e.key === "ArrowUp" && lim) { sSel = (sSel - 1 + lim) % lim; drawHits(); e.preventDefault(); }
+      else if (e.key === "Enter" && sSel >= 0) { replaceCurrentSlot(sHits[sSel]); e.preventDefault(); }
+      else if (e.key === "Escape") { $("sres").hidden = true; sSel = -1; e.target.blur(); }
+    });
+    $("sres").addEventListener("mousedown", (e) => {
+      const sr = e.target.closest("[data-sr]");
+      if (!sr) return;
+      e.preventDefault();
+      replaceCurrentSlot(+sr.dataset.sr);
+    });
+    document.addEventListener("click", (e) => {
+      const t = e.target;
+      if (!t.closest(".srch")) $("sres").hidden = true;
+    });
+    window.addEventListener("beforeunload", (e) => { if (busy()) { e.preventDefault(); e.returnValue = ""; } });
+
+    /* ---------- старт ---------- */
+    const m0 = load(LS.mode, { type: "block", b: 0 });
+    startMode(m0 && m0.type === "block" && m0.b >= 0 && m0.b < BLOCKS ? m0 : m0 && m0.type === "random" ? m0 : { type: "block", b: 0 });
+  </script>
+</body>
+
+</html>
